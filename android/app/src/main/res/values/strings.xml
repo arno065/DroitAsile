@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DroitAsile</string>
+    <string name="title_activity_main">DroitAsile</string>
+    <string name="package_name">fr.droitasile.guide</string>
+    <string name="custom_url_scheme">fr.droitasile.guide</string>
+</resources>

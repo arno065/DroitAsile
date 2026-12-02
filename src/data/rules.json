@@ -1,0 +1,1320 @@
+{
+  "reviewed": "2026-12-02",
+  "statuses": {
+    "refugie_statutaire": {
+      "title": {
+        "fr": "Réfugié statutaire",
+        "en": "Recognised refugee",
+        "ar": "لاجئ معترف به",
+        "uk": "Визнаний біженець",
+        "fa": "پناهندهٔ به‌رسمیت‌شناخته‌شده"
+      },
+      "description": {
+        "fr": "Carte de résident de 10 ans ou document provisoire attestant du statut de réfugié.",
+        "en": "10-year residence card or temporary document confirming refugee status.",
+        "ar": "بطاقة إقامة لعشر سنوات أو وثيقة مؤقتة تثبت صفة اللاجئ.",
+        "uk": "10-річна посвідка на проживання або тимчасовий документ, що підтверджує статус біженця.",
+        "fa": "کارت اقامت ۱۰ ساله یا مدرک موقت تأیید وضعیت پناهندگی."
+      }
+    },
+    "protection_subsidiaire": {
+      "title": {
+        "fr": "Protection subsidiaire",
+        "en": "Subsidiary protection",
+        "ar": "الحماية الفرعية",
+        "uk": "Додатковий захист",
+        "fa": "حمایت تکمیلی"
+      },
+      "description": {
+        "fr": "Carte de séjour pluriannuelle, jusqu’à 4 ans, ou décision de protection subsidiaire.",
+        "en": "Multi-year residence card of up to 4 years or a subsidiary protection decision.",
+        "ar": "بطاقة إقامة متعددة السنوات حتى أربع سنوات أو قرار بمنح الحماية الفرعية.",
+        "uk": "Багаторічна посвідка на строк до 4 років або рішення про надання додаткового захисту.",
+        "fa": "کارت اقامت چندساله تا ۴ سال یا تصمیم اعطای حمایت تکمیلی."
+      }
+    },
+    "protection_temporaire": {
+      "title": {
+        "fr": "Protection temporaire",
+        "en": "Temporary protection",
+        "ar": "الحماية المؤقتة",
+        "uk": "Тимчасовий захист",
+        "fa": "حمایت موقت"
+      },
+      "description": {
+        "fr": "Autorisation provisoire de séjour (APS) de six mois, renouvelable, par exemple pour les personnes déplacées d’Ukraine.",
+        "en": "Renewable six-month temporary residence permit (APS), for example for people displaced from Ukraine.",
+        "ar": "تصريح إقامة مؤقت (APS) لمدة ستة أشهر قابلة للتجديد، مثل الممنوح للنازحين من أوكرانيا.",
+        "uk": "Поновлюваний тимчасовий дозвіл на перебування (APS) на шість місяців, наприклад для переміщених з України.",
+        "fa": "اجازهٔ اقامت موقت شش‌ماههٔ قابل تمدید (APS)، مانند اجازهٔ افراد آواره از اوکراین."
+      }
+    },
+    "demandeur_asile": {
+      "title": {
+        "fr": "Demande d’asile en cours",
+        "en": "Pending asylum application",
+        "ar": "طلب لجوء قيد النظر",
+        "uk": "Заява про притулок на розгляді",
+        "fa": "درخواست پناهندگی در حال بررسی"
+      },
+      "description": {
+        "fr": "Attestation de demande d’asile pendant l’examen de votre dossier.",
+        "en": "Asylum application certificate while your case is being examined.",
+        "ar": "شهادة طلب لجوء أثناء دراسة ملفك.",
+        "uk": "Довідка про подання заяви про притулок на час її розгляду.",
+        "fa": "گواهی درخواست پناهندگی در مدت بررسی پرونده."
+      }
+    },
+    "naturalise_ex_refugie": {
+      "title": {
+        "fr": "Français naturalisé (ex-réfugié)",
+        "en": "Naturalised French citizen (former refugee)",
+        "ar": "مواطن فرنسي بالتجنس (لاجئ سابق)",
+        "uk": "Громадянин Франції після натуралізації (колишній біженець)",
+        "fa": "شهروند فرانسه از راه تابعیت (پناهندهٔ پیشین)"
+      },
+      "description": {
+        "fr": "Nationalité française acquise après la protection. Les actes français sont à demander au service qui les détient.",
+        "en": "Acquired French nationality after protection. Request French records from the office that holds them.",
+        "ar": "اكتسبت الجنسية الفرنسية بعد الحماية. اطلب الوثائق الفرنسية من الجهة التي تحتفظ بها.",
+        "uk": "Ви набули французьке громадянство після захисту. Запитуйте французькі акти у службі, яка їх зберігає.",
+        "fa": "پس از حمایت تابعیت فرانسه را گرفته‌اید. سند فرانسوی را از ادارهٔ نگهدارنده بخواهید."
+      }
+    }
+  },
+  "blockers": {
+    "mariage_france": {
+      "title": {
+        "fr": "Mariage en France",
+        "en": "Marriage in France",
+        "ar": "الزواج في فرنسا",
+        "uk": "Шлюб у Франції",
+        "fa": "ازدواج در فرانسه"
+      },
+      "description": {
+        "fr": "Acte de naissance indisponible, trop ancien ou certificat de coutume demandé.",
+        "en": "Birth record unavailable or too old, or a certificate of customs requested.",
+        "ar": "وثيقة الولادة غير متوفرة أو قديمة، أو طُلبت شهادة العرف.",
+        "uk": "Акт про народження недоступний чи застарілий або вимагають довідку про звичаї.",
+        "fa": "سند تولد در دسترس نیست یا قدیمی است، یا گواهی قانون کشور خواسته‌اند."
+      }
+    },
+    "mariage_etranger": {
+      "title": {
+        "fr": "Mariage à l’étranger",
+        "en": "Marriage abroad",
+        "ar": "الزواج في الخارج",
+        "uk": "Шлюб за кордоном",
+        "fa": "ازدواج در خارج"
+      },
+      "description": {
+        "fr": "Mariage hors du pays d’origine, capacité à mariage et reconnaissance en France.",
+        "en": "Marriage outside your country of origin, capacity to marry and recognition in France.",
+        "ar": "الزواج خارج بلد المنشأ والأهلية للزواج والاعتراف في فرنسا.",
+        "uk": "Шлюб поза країною походження, шлюбна правоздатність і визнання у Франції.",
+        "fa": "ازدواج بیرون از کشور مبدأ، گواهی صلاحیت ازدواج و شناسایی در فرانسه."
+      }
+    },
+    "demande_consulat_origine": {
+      "title": {
+        "fr": "Document du consulat d’origine",
+        "en": "Document from your country’s consulate",
+        "ar": "وثيقة من قنصلية بلد المنشأ",
+        "uk": "Документ від консульства країни походження",
+        "fa": "مدرک از کنسولگری کشور مبدأ"
+      },
+      "description": {
+        "fr": "Un agent vous demande une pièce délivrée par les autorités de votre pays d’origine.",
+        "en": "An official asks for a document issued by the authorities of your country of origin.",
+        "ar": "موظف يطلب وثيقة صادرة عن سلطات بلد منشئك.",
+        "uk": "Працівник установи вимагає документ від влади країни походження.",
+        "fa": "کارمند از شما مدرکی می‌خواهد که مقامات کشور مبدأ صادر کرده‌اند."
+      }
+    },
+    "titre_voyage": {
+      "title": {
+        "fr": "Titre de voyage ou passeport",
+        "en": "Travel document or passport",
+        "ar": "وثيقة سفر أو جواز سفر",
+        "uk": "Проїзний документ або паспорт",
+        "fa": "سند سفر یا گذرنامه"
+      },
+      "description": {
+        "fr": "Première demande, renouvellement ou obstacle à un déplacement.",
+        "en": "First application, renewal or a problem with travelling.",
+        "ar": "طلب أول أو تجديد أو عائق أمام السفر.",
+        "uk": "Перша заява, поновлення або перешкода для поїздки.",
+        "fa": "درخواست نخست، تمدید یا مانع در سفر."
+      }
+    }
+  },
+  "sources": {
+    "civil": {
+      "title": "Code civil, art. 34-1, 47, 63, 70 et 71",
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
+    },
+    "art71": {
+      "title": "Code civil, art. 71 — acte de notoriété",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780862"
+    },
+    "wedding": {
+      "title": "Service Public — Mariage en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F930"
+    },
+    "ofpraWedding": {
+      "title": "OFPRA — Je souhaite me marier",
+      "url": "https://www.ofpra.gouv.fr/je-souhaite-me-marier"
+    },
+    "custom": {
+      "title": "OFPRA — Fin de la délivrance des certificats de coutume",
+      "url": "https://www.ofpra.gouv.fr/actualites/fin-de-la-delivrance-des-certificats-de-coutume"
+    },
+    "civilOfpra": {
+      "title": "CESEDA, art. L. 121-9 — actes établis ou authentifiés par l’OFPRA",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042777575"
+    },
+    "endRef": {
+      "title": "CESEDA, art. L. 511-8 — cessation du statut de réfugié",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042776175"
+    },
+    "geneva": {
+      "title": "Convention de Genève du 28 juillet 1951, art. 1 C et 12",
+      "url": "https://www.unhcr.org/fr/media/convention-et-protocole-relatifs-au-statut-des-refugies"
+    },
+    "endSub": {
+      "title": "CESEDA, art. L. 512-3 — fin de la protection subsidiaire",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042776165"
+    },
+    "rights": {
+      "title": "OFPRA — Mes droits et obligations",
+      "url": "https://www.ofpra.gouv.fr/mes-droits-et-obligations"
+    },
+    "apostille": {
+      "title": "OFPRA — Évolution de démarches d’état civil au 1er mai 2026",
+      "url": "https://www.ofpra.gouv.fr/actualites/evolution-de-demarches-detat-civil-a-lofpra"
+    },
+    "abroad": {
+      "title": "Service Public — Mariage d’un Français à l’étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21614"
+    },
+    "ccam": {
+      "title": "Code civil, art. 171-2 — certificat de capacité à mariage",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006422258"
+    },
+    "transcript": {
+      "title": "Code civil, art. 171-5 — transcription du mariage d’un Français",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006422283"
+    },
+    "travelCode": {
+      "title": "CESEDA, art. L. 561-1 et L. 561-9 à L. 561-13",
+      "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772540/"
+    },
+    "tvr": {
+      "title": "Service Public — Document de voyage du réfugié",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15401"
+    },
+    "tiv": {
+      "title": "Service Public — Titre d’identité et de voyage (protection subsidiaire)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2689"
+    },
+    "temp": {
+      "title": "CESEDA, art. L. 581-3 — séjour sous protection temporaire",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042775683"
+    },
+    "comparison": {
+      "title": "Service Public — Réfugié, protection subsidiaire ou temporaire",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F299"
+    },
+    "asylum": {
+      "title": "Service Public — Demande d’asile",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2232"
+    },
+    "asylumCert": {
+      "title": "CESEDA, art. L. 521-7 — attestation de demande d’asile",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042776123"
+    },
+    "reentry": {
+      "title": "Service Public — Retour en France après une sortie de l’espace Schengen",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12189"
+    },
+    "passport": {
+      "title": "Service Public — Première demande de passeport français",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14929"
+    },
+    "scec": {
+      "title": "Service Public — Acte de naissance d’un Français né à l’étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427"
+    },
+    "bank": {
+      "title": "Service Public — Droit au compte bancaire",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2417"
+    },
+    "foreignAuth": {
+      "title": "Service Public — Authentification d’un acte public étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1402"
+    },
+    "frenchAuth": {
+      "title": "Service Public — Apostille ou légalisation d’un acte public français",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1400"
+    },
+    "ofpraFaq": {
+      "title": "OFPRA — Démarches en ligne et justificatifs d’état civil",
+      "url": "https://www.ofpra.gouv.fr/faq/les-demarches-en-ligne"
+    },
+    "countryAuth": {
+      "title": "Service Public — Vérifier l’apostille, la légalisation ou la dispense selon le pays",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R79743"
+    },
+    "travelRef": {
+      "title": "CESEDA, art. L. 561-9 — titre de voyage pour réfugié",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042775768"
+    },
+    "travelSub": {
+      "title": "CESEDA, art. L. 561-10 — titre d’identité et de voyage",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042775766"
+    },
+    "naturalisation": {
+      "title": "Service Public — Naturalisation française par décret",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213"
+    }
+  },
+  "rules": {
+    "refugie_statutaire": {
+      "mariage_france": {
+        "authority": {
+          "fr": "Mairie du mariage, OFPRA pour les actes qu’il détient, notaire si l’acte est impossible à obtenir.",
+          "en": "Wedding town hall, OFPRA for records it holds, and a notary if the record cannot be obtained.",
+          "ar": "بلدية الزواج، والمكتب الفرنسي لحماية اللاجئين وعديمي الجنسية (OFPRA) للوثائق التي يحتفظ بها، وكاتب عدل عند تعذر الحصول على الوثيقة.",
+          "uk": "Мерія за місцем шлюбу, OFPRA щодо актів, які він зберігає, та нотаріус, якщо акт неможливо отримати.",
+          "fa": "شهرداری محل ازدواج، OFPRA برای سندهای نزد آن، و دفتر اسناد رسمی اگر گرفتن سند ناممکن باشد."
+        },
+        "alert": {
+          "fr": "Évitez toute démarche auprès des autorités du pays d’origine. La reprise volontaire de leur protection peut conduire l’OFPRA à examiner une cessation du statut.",
+          "en": "Avoid approaching the authorities of your country of origin. Voluntarily seeking their protection again may lead OFPRA to review whether your status should end.",
+          "ar": "تجنّب مراجعة سلطات بلد المنشأ. قد تدفع الاستعانة مجدداً وبمحض الإرادة بحمايتها OFPRA إلى بحث إنهاء صفة اللاجئ.",
+          "uk": "Уникайте звернень до органів країни походження. Добровільне повторне користування їхнім захистом може стати підставою для розгляду припинення статусу OFPRA.",
+          "fa": "به مقامات کشور مبدأ مراجعه نکنید. بهره‌گیری داوطلبانهٔ دوباره از حمایت آنان ممکن است موجب بررسی پایان وضعیت پناهندگی از سوی OFPRA شود."
+        },
+        "steps": [
+          {
+            "fr": "Demandez à l’OFPRA un certificat de naissance de moins de trois mois. Si la reconstitution est en cours, joignez la décision de protection et la preuve de votre demande et demandez à la mairie comment compléter votre dossier.",
+            "en": "Request an OFPRA birth certificate less than three months old. If your record is being reconstructed, show the protection decision and proof of your request and ask the town hall how to complete the application.",
+            "ar": "اطلب شهادة ولادة من OFPRA لا يتجاوز عمرها ثلاثة أشهر. إذا كانت قيد إعادة الإنشاء، أرفق قرار الحماية وإثبات طلبك واسأل البلدية كيف تستكمل الملف.",
+            "uk": "Замовте в OFPRA акт про народження, виданий менш ніж три місяці тому. Якщо його ще відновлюють, додайте рішення про захист і підтвердження запиту та уточніть у мерії, як завершити подання.",
+            "fa": "از OFPRA گواهی تولدی بخواهید که کمتر از سه ماه از صدورش گذشته باشد. اگر در حال بازسازی است، تصمیم حمایت و مدرک درخواست را ارائه دهید و از شهرداری راه تکمیل پرونده را بپرسید."
+          },
+          {
+            "fr": "Pour un mariage en France, le certificat de coutume n’est plus exigé de ces personnes protégées depuis le 15 février 2023. Demandez à la mairie quelles pièces peuvent établir votre situation matrimoniale.",
+            "en": "For marriage in France, people with this protection have not needed a certificate of customs since 15 February 2023. Ask the town hall what evidence can establish your marital status.",
+            "ar": "منذ 15 فبراير 2023 لا تُطلب شهادة العرف من هؤلاء المحميين للزواج في فرنسا. اسأل البلدية عن الوثائق التي تثبت حالتك الزوجية.",
+            "uk": "З 15 лютого 2023 року особи з цим захистом не подають довідку про звичаї для шлюбу у Франції. Запитайте в мерії, чим підтвердити сімейний стан.",
+            "fa": "برای ازدواج در فرانسه از ۱۵ فوریهٔ ۲۰۲۳ این گروه از افراد تحت حمایت به گواهی قانون کشور نیاز ندارند. از شهرداری مدارک اثبات وضعیت تأهل را بپرسید."
+          },
+          {
+            "fr": "Si l’acte de naissance est impossible à obtenir, consultez un notaire pour l’acte de notoriété de l’article 71, avec au moins trois témoins et les justificatifs disponibles.",
+            "en": "If it is impossible to obtain the birth record, ask a notary about an Article 71 attestation based on at least three witnesses and any available evidence.",
+            "ar": "إذا استحال الحصول على وثيقة الولادة، راجع كاتب عدل بشأن وثيقة إثبات الشهرة وفق المادة 71، مع ثلاثة شهود على الأقل والوثائق المتاحة.",
+            "uk": "Якщо акт про народження неможливо отримати, зверніться до нотаріуса щодо акта за статтею 71 із щонайменше трьома свідками та наявними доказами.",
+            "fa": "اگر گرفتن سند تولد ناممکن است، دربارهٔ گواهی موضوع مادهٔ ۷۱ با دفتر اسناد رسمی مشورت کنید و دست‌کم سه گواه و مدارک موجود را همراه ببرید."
+          },
+          {
+            "fr": "Si le dossier est bloqué, demandez un écrit de la mairie. Vous pouvez demander au procureur de la République du tribunal judiciaire compétent d’examiner la difficulté d’état civil.",
+            "en": "If blocked, ask the town hall for a written response. You can ask the public prosecutor at the competent court to examine the civil registry issue.",
+            "ar": "إذا تعطل الملف فاطلب رداً مكتوباً من البلدية. يمكنك طلب دراسة إشكال الحالة المدنية من وكيل الجمهورية لدى المحكمة المختصة.",
+            "uk": "Якщо справа зупинилась, попросіть письмову відповідь мерії. Можна звернутися до прокурора при компетентному суді щодо проблеми з реєстрацією.",
+            "fa": "اگر پرونده متوقف شد، پاسخ کتبی شهرداری را بخواهید. می‌توانید بررسی مشکل ثبت احوال را از دادستان دادگاه صالح درخواست کنید."
+          }
+        ],
+        "counter": {
+          "title": "Mariage en France · Réfugié statutaire",
+          "paragraphs": [
+            "Pour le dossier de mariage, l’OFPRA indique de produire un certificat de naissance de moins de trois mois. Pour le mariage en France, l’OFPRA a annoncé la fin de l’exigence du certificat de coutume le 15 février 2023 pour les réfugiés, apatrides et bénéficiaires de la protection subsidiaire. L’Office ne délivre pas de certificat de célibat. Une déclaration sur l’honneur n’emporte pas dispense générale des justificatifs. Le certificat de naissance établi par l’OFPRA relève de l’article L. 121-9 du CESEDA.",
+            "En cas d’impossibilité de se procurer l’acte de naissance, l’article 71 du Code civil permet de produire un acte de notoriété délivré par un notaire ou, à l’étranger, par les autorités diplomatiques ou consulaires françaises compétentes. Il repose sur les déclarations d’au moins trois témoins, ainsi que les autres pièces produites, et mentionne l’identité, la profession et le domicile du futur époux et de ses parents s’ils sont connus, le lieu et, autant que possible, l’époque de la naissance, ainsi que l’empêchement. Les témoins et l’autorité qui le délivre le signent.",
+            "Les articles 63, 70 et 71 du Code civil régissent les pièces du dossier de mariage en France. Si une pièce ou une condition fait difficulté, merci de préciser par écrit les justificatifs recevables. L’officier de l’état civil exerce ses fonctions sous le contrôle du procureur de la République (art. 34-1)."
+          ]
+        },
+        "sources": [
+          "civil",
+          "art71",
+          "wedding",
+          "civilOfpra",
+          "ofpraWedding",
+          "ofpraFaq",
+          "custom"
+        ]
+      },
+      "mariage_etranger": {
+        "authority": {
+          "fr": "Autorité du pays de célébration et consulat de France avant le mariage, puis OFPRA pour la mention sur le certificat de naissance.",
+          "en": "Local authority and French consulate before the wedding, then OFPRA for the annotation on its birth certificate.",
+          "ar": "سلطات بلد الزواج والقنصلية الفرنسية قبله، ثم OFPRA لإضافة بيان الزواج إلى شهادة الولادة.",
+          "uk": "Орган країни укладення шлюбу та французьке консульство до церемонії, потім OFPRA для відмітки в акті про народження.",
+          "fa": "پیش از ازدواج، مقام کشور محل ازدواج و کنسولگری فرانسه؛ سپس OFPRA برای درج ازدواج در سند تولد."
+        },
+        "alert": {
+          "fr": "Évitez toute démarche auprès des autorités du pays d’origine. La reprise volontaire de leur protection peut conduire l’OFPRA à examiner une cessation du statut.",
+          "en": "Avoid approaching the authorities of your country of origin. Voluntarily seeking their protection again may lead OFPRA to review whether your status should end.",
+          "ar": "تجنّب مراجعة سلطات بلد المنشأ. قد تدفع الاستعانة مجدداً وبمحض الإرادة بحمايتها OFPRA إلى بحث إنهاء صفة اللاجئ.",
+          "uk": "Уникайте звернень до органів країни походження. Добровільне повторне користування їхнім захистом може стати підставою для розгляду припинення статусу OFPRA.",
+          "fa": "به مقامات کشور مبدأ مراجعه نکنید. بهره‌گیری داوطلبانهٔ دوباره از حمایت آنان ممکن است موجب بررسی پایان وضعیت پناهندگی از سوی OFPRA شود."
+        },
+        "steps": [
+          {
+            "fr": "Avant la célébration, demandez au consulat de France compétent les pièces et la procédure pour obtenir le certificat de capacité à mariage (CCAM). Vérifiez aussi les conditions auprès de l’autorité locale.",
+            "en": "Before the ceremony, ask the competent French consulate what documents and steps are needed for the certificate of capacity to marry (CCAM). Check local requirements as well.",
+            "ar": "قبل الزواج اسأل القنصلية الفرنسية المختصة عن الوثائق والإجراءات للحصول على شهادة الأهلية للزواج (CCAM)، وتحقق من متطلبات السلطة المحلية.",
+            "uk": "До церемонії запитайте в компетентному консульстві Франції про документи та порядок отримання CCAM. Уточніть також місцеві вимоги.",
+            "fa": "پیش از مراسم، مدارک و روند دریافت گواهی صلاحیت ازدواج (CCAM) را از کنسولگری مسئول فرانسه بپرسید. شرایط محل ازدواج را نیز بررسی کنید."
+          },
+          {
+            "fr": "Vérifiez si l’acte de mariage doit être apostillé, légalisé ou s’il est dispensé, selon le pays qui l’a émis. Préparez une traduction française par un traducteur habilité si elle est exigée.",
+            "en": "Check whether the marriage record needs an apostille, legalisation or neither, depending on the issuing country. Arrange a French translation by an authorised translator if required.",
+            "ar": "تحقق مما إذا كانت وثيقة الزواج تحتاج إلى أبوستيل أو تصديق أو معفاة، حسب بلد إصدارها. حضّر ترجمة فرنسية لدى مترجم معتمد إذا طُلبت.",
+            "uk": "Уточніть за країною видачі, чи потрібен апостиль, легалізація або діє звільнення. За вимогою підготуйте переклад французькою в уповноваженого перекладача.",
+            "fa": "بر اساس کشور صادرکننده بررسی کنید سند ازدواج نیاز به آپوستیل، تصدیق یا معافیت دارد. در صورت لزوم ترجمهٔ فرانسوی را از مترجم مجاز بگیرید."
+          },
+          {
+            "fr": "Après la cérémonie, utilisez le formulaire OFPRA d’inscription en marge. Joignez le CCAM, l’acte et sa traduction requise, ainsi que les preuves de votre présence à la cérémonie. Conservez titres de transport et tampons d’entrée et de sortie.",
+            "en": "After the ceremony, use OFPRA’s annotation form. Include the CCAM, the record and required translation, and proof that you attended in person. Keep travel tickets and entry and exit stamps.",
+            "ar": "بعد الزواج استخدم نموذج OFPRA لإضافة البيان الهامشي. أرفق شهادة الأهلية، والعقد وترجمته المطلوبة وأدلة حضورك. احتفظ بتذاكر السفر وأختام الدخول والخروج.",
+            "uk": "Після церемонії подайте форму OFPRA для відмітки. Додайте CCAM, акт і потрібний переклад та докази особистої участі. Збережіть квитки й штампи про в’їзд і виїзд.",
+            "fa": "پس از مراسم فرم درج حاشیه‌ای OFPRA را پر کنید. CCAM، سند و ترجمهٔ لازم و مدرک حضور خود را پیوست کنید. بلیت‌ها و مهرهای ورود و خروج را نگه دارید."
+          }
+        ],
+        "counter": {
+          "title": "CCAM et mention du mariage célébré à l’étranger · Réfugié statutaire",
+          "paragraphs": [
+            "Le parcours publié par l’OFPRA prévoit une démarche préalable auprès du poste français du lieu de célébration pour le CCAM (dossier prévu à l’article 63 du Code civil), puis une demande de mention en marge du certificat OFPRA, avec le CCAM, l’acte étranger, la traduction requise et la preuve de comparution personnelle. L’OFPRA ne délivre alors ni certificat de mariage ni livret de famille.",
+            "Depuis le 1er mai 2026, l’OFPRA demande l’authentification des actes publics étrangers pour certaines démarches dont le mariage à l’étranger, lorsque la réglementation l’exige. Cette formalité ne doit jamais conduire la personne protégée à se rapprocher des autorités de son pays d’origine. Pour l’authentification à l’étranger d’un acte français, le notariat est compétent pour l’apostille depuis le 1er mai 2025 et pour la légalisation depuis le 1er septembre 2025, selon la formalité exigée.",
+            "La mention au dossier OFPRA est distincte de la transcription française prévue à l’article 171-5 lorsqu’un époux est français."
+          ]
+        },
+        "sources": [
+          "ofpraWedding",
+          "apostille",
+          "foreignAuth",
+          "countryAuth",
+          "frenchAuth",
+          "civil",
+          "civilOfpra",
+          "transcript",
+          "geneva"
+        ]
+      },
+      "demande_consulat_origine": {
+        "authority": {
+          "fr": "Service qui exige la pièce, et OFPRA pour l’état civil relevant de sa compétence.",
+          "en": "The office requesting the document, and OFPRA for civil records within its remit.",
+          "ar": "الجهة التي تطلب الوثيقة وOFPRA لوثائق الحالة المدنية الداخلة في اختصاصه.",
+          "uk": "Установа, що вимагає документ, та OFPRA щодо актів у межах його повноважень.",
+          "fa": "ادارهٔ درخواست‌کننده و OFPRA برای اسناد ثبت احوال در حوزهٔ صلاحیتش."
+        },
+        "alert": {
+          "fr": "Évitez toute démarche auprès des autorités du pays d’origine. La reprise volontaire de leur protection peut conduire l’OFPRA à examiner une cessation du statut.",
+          "en": "Avoid approaching the authorities of your country of origin. Voluntarily seeking their protection again may lead OFPRA to review whether your status should end.",
+          "ar": "تجنّب مراجعة سلطات بلد المنشأ. قد تدفع الاستعانة مجدداً وبمحض الإرادة بحمايتها OFPRA إلى بحث إنهاء صفة اللاجئ.",
+          "uk": "Уникайте звернень до органів країни походження. Добровільне повторне користування їхнім захистом може стати підставою для розгляду припинення статусу OFPRA.",
+          "fa": "به مقامات کشور مبدأ مراجعه نکنید. بهره‌گیری داوطلبانهٔ دوباره از حمایت آنان ممکن است موجب بررسی پایان وضعیت پناهندگی از سوی OFPRA شود."
+        },
+        "steps": [
+          {
+            "fr": "Présentez la décision ou le justificatif de protection, et l’acte OFPRA s’il répond à la demande. Pour un contrôle d’identité, vérifiez les justificatifs admis par le service concerné.",
+            "en": "Show proof of protection and an OFPRA record if it meets the request. For identity verification, check which documents the office accepts.",
+            "ar": "أبرز قرار الحماية أو ما يثبتها، ووثيقة OFPRA إذا كانت تلبي الطلب. للتحقق من الهوية، اسأل الجهة عن المستندات المقبولة.",
+            "uk": "Покажіть доказ захисту й акт OFPRA, якщо він відповідає вимозі. Для встановлення особи з’ясуйте, які документи приймає установа.",
+            "fa": "مدرک حمایت و در صورت ارتباط سند OFPRA را نشان دهید. برای احراز هویت، مدارک پذیرفته‌شدهٔ همان اداره را بررسی کنید."
+          },
+          {
+            "fr": "Demandez le nom précis de la pièce, le fondement de la demande et les pièces de remplacement recevables pour cette démarche. Demandez une réponse écrite si le blocage persiste.",
+            "en": "Ask for the exact document, the basis for the request, and acceptable alternatives for this procedure. Ask for a written response if the issue persists.",
+            "ar": "اطلب اسم الوثيقة على وجه الدقة وأساس الطلب والبدائل المقبولة لهذه المعاملة. اطلب رداً مكتوباً إذا استمر التعطيل.",
+            "uk": "Уточніть точну назву документа, підставу вимоги й прийнятні заміни для цієї процедури. Якщо проблема лишається, попросіть письмову відповідь.",
+            "fa": "نام دقیق مدرک، مبنای درخواست و جایگزین‌های پذیرفتنی برای همان کار را بپرسید. اگر مشکل باقی ماند، پاسخ کتبی بگیرید."
+          }
+        ],
+        "counter": {
+          "title": "Pièce du pays d’origine · Réfugié statutaire",
+          "paragraphs": [
+            "En application de l’article L. 121-9 du CESEDA, les actes et documents établis par l’OFPRA dans son champ de compétence ont la valeur d’actes authentiques. Merci de préciser la pièce exacte exigée, son fondement et les justificatifs alternatifs recevables pour la démarche concernée. Les règles de vérification de l’identité restent propres à la démarche.",
+            "L’article L. 511-8 du CESEDA renvoie aux clauses de cessation de l’article 1 C de la Convention de Genève, dont le fait de se réclamer volontairement à nouveau de la protection du pays de nationalité. Une prise de contact ne produit pas une cessation automatique. Pour un mariage en France, l’OFPRA précise que l’officier de l’état civil ne doit ni contacter les autorités du pays d’origine du réfugié ni inviter celui-ci à les saisir.",
+            "En cas de refus d’ouverture d’un compte, la procédure du droit au compte peut être examinée si ses conditions sont réunies."
+          ]
+        },
+        "sources": [
+          "civilOfpra",
+          "endRef",
+          "geneva",
+          "ofpraWedding",
+          "rights",
+          "bank"
+        ]
+      },
+      "titre_voyage": {
+        "authority": {
+          "fr": "Préfecture du domicile, demande sur l’ANEF.",
+          "en": "Local prefecture, application through ANEF.",
+          "ar": "المحافظة المختصة بمحل السكن، والطلب عبر ANEF.",
+          "uk": "Префектура за місцем проживання, заява через ANEF.",
+          "fa": "پرفکتور محل سکونت، درخواست از طریق ANEF."
+        },
+        "alert": {
+          "fr": "Vérifiez les pays exclus inscrits sur le titre, les visas du pays de destination et de transit, et les pièces de retour en France.",
+          "en": "Check the countries excluded on the document, visas for destination and transit, and the documents required to return to France.",
+          "ar": "تحقق من البلدان المستثناة في الوثيقة وتأشيرات المقصد والعبور ووثائق العودة إلى فرنسا.",
+          "uk": "Перевірте виключені країни у проїзному документі, візи для країни призначення й транзиту та документи для повернення до Франції.",
+          "fa": "کشورهای مستثنا روی سند، ویزاهای مقصد و ترانزیت و مدارک لازم برای بازگشت به فرانسه را بررسی کنید."
+        },
+        "steps": [
+          {
+            "fr": "Déposez votre demande de titre de voyage sur l’ANEF. Préparez le titre de séjour valide, la décision de protection, le justificatif de domicile et les photos selon les instructions.",
+            "en": "Apply for a travel document through ANEF. Prepare your valid residence permit, protection decision, address evidence and photographs as instructed.",
+            "ar": "قدّم طلب وثيقة السفر عبر ANEF. جهز تصريح الإقامة الساري وقرار الحماية وإثبات السكن والصور وفق التعليمات.",
+            "uk": "Подайте заяву на проїзний документ через ANEF. Підготуйте чинну посвідку, рішення про захист, підтвердження адреси та фото за інструкціями.",
+            "fa": "در ANEF درخواست سند سفر ثبت کنید. کارت اقامت معتبر، تصمیم حمایت، مدرک نشانی و عکس را طبق راهنما آماده کنید."
+          },
+          {
+            "fr": "Pour un blocage ANEF, conservez la référence du dossier et contactez l’assistance ANEF ou le point d’accueil numérique de la préfecture. Demandez par écrit la pièce qui manque.",
+            "en": "For an ANEF issue, keep your case reference and contact ANEF support or the prefecture’s digital help desk. Ask in writing which document is missing.",
+            "ar": "إذا تعطل الطلب في ANEF احتفظ بمرجع الملف واتصل بالدعم أو بنقطة المساعدة الرقمية في المحافظة. اطلب تحديد الوثيقة الناقصة كتابياً.",
+            "uk": "У разі проблеми з ANEF збережіть номер справи й зверніться до підтримки ANEF або пункту цифрової допомоги префектури. Письмово запитайте, якого документа бракує.",
+            "fa": "اگر در ANEF به مشکل خوردید، شمارهٔ پرونده را نگه دارید و با پشتیبانی یا مرکز کمک دیجیتال پرفکتور تماس بگیرید. مدرک ناقص را کتبی بپرسید."
+          }
+        ],
+        "counter": {
+          "title": "Titre de voyage pour réfugié (TVR) · Réfugié statutaire",
+          "paragraphs": [
+            "L’article L. 561-9 du CESEDA prévoit, pour le bénéficiaire du statut concerné muni d’un titre de séjour en cours de validité et toujours sous protection de l’OFPRA, la délivrance possible de ce document, sous réserve notamment des motifs impérieux de sécurité nationale ou d’ordre public.",
+            "L’article L. 561-1 concerne le titre de séjour. Le titre de voyage relève des dispositions distinctes de la section 4. Merci d’indiquer la pièce manquante ou la suite réservée à la demande ANEF. Les restrictions territoriales figurant sur le titre, les visas et les conditions du retour restent à vérifier."
+          ]
+        },
+        "sources": [
+          "travelCode",
+          "travelRef",
+          "tvr",
+          "reentry"
+        ]
+      }
+    },
+    "protection_subsidiaire": {
+      "mariage_france": {
+        "authority": {
+          "fr": "Mairie du mariage, OFPRA pour les actes qu’il détient, notaire si l’acte est impossible à obtenir.",
+          "en": "Wedding town hall, OFPRA for records it holds, and a notary if the record cannot be obtained.",
+          "ar": "بلدية الزواج، والمكتب الفرنسي لحماية اللاجئين وعديمي الجنسية (OFPRA) للوثائق التي يحتفظ بها، وكاتب عدل عند تعذر الحصول على الوثيقة.",
+          "uk": "Мерія за місцем шлюбу, OFPRA щодо актів, які він зберігає, та нотаріус, якщо акт неможливо отримати.",
+          "fa": "شهرداری محل ازدواج، OFPRA برای سندهای نزد آن، و دفتر اسناد رسمی اگر گرفتن سند ناممکن باشد."
+        },
+        "alert": {
+          "fr": "Évitez de solliciter les autorités du pays d’origine sans avis préalable. Le risque dépend de votre dossier et des motifs de votre protection.",
+          "en": "Avoid approaching the authorities of your country of origin without advice. The risk depends on your case and the grounds for your protection.",
+          "ar": "تجنّب مراجعة سلطات بلد المنشأ قبل استشارة مختص. يتوقف الخطر على ملفك وأسباب الحماية.",
+          "uk": "Перед зверненням до органів країни походження отримайте консультацію. Ризик залежить від справи та підстав захисту.",
+          "fa": "بدون مشورت قبلی به مقامات کشور مبدأ مراجعه نکنید. خطر به پرونده و دلیل حمایت شما بستگی دارد."
+        },
+        "steps": [
+          {
+            "fr": "Demandez à l’OFPRA un certificat de naissance de moins de trois mois. Si la reconstitution est en cours, joignez la décision de protection et la preuve de votre demande et demandez à la mairie comment compléter votre dossier.",
+            "en": "Request an OFPRA birth certificate less than three months old. If your record is being reconstructed, show the protection decision and proof of your request and ask the town hall how to complete the application.",
+            "ar": "اطلب شهادة ولادة من OFPRA لا يتجاوز عمرها ثلاثة أشهر. إذا كانت قيد إعادة الإنشاء، أرفق قرار الحماية وإثبات طلبك واسأل البلدية كيف تستكمل الملف.",
+            "uk": "Замовте в OFPRA акт про народження, виданий менш ніж три місяці тому. Якщо його ще відновлюють, додайте рішення про захист і підтвердження запиту та уточніть у мерії, як завершити подання.",
+            "fa": "از OFPRA گواهی تولدی بخواهید که کمتر از سه ماه از صدورش گذشته باشد. اگر در حال بازسازی است، تصمیم حمایت و مدرک درخواست را ارائه دهید و از شهرداری راه تکمیل پرونده را بپرسید."
+          },
+          {
+            "fr": "Pour un mariage en France, le certificat de coutume n’est plus exigé de ces personnes protégées depuis le 15 février 2023. Demandez à la mairie quelles pièces peuvent établir votre situation matrimoniale.",
+            "en": "For marriage in France, people with this protection have not needed a certificate of customs since 15 February 2023. Ask the town hall what evidence can establish your marital status.",
+            "ar": "منذ 15 فبراير 2023 لا تُطلب شهادة العرف من هؤلاء المحميين للزواج في فرنسا. اسأل البلدية عن الوثائق التي تثبت حالتك الزوجية.",
+            "uk": "З 15 лютого 2023 року особи з цим захистом не подають довідку про звичаї для шлюбу у Франції. Запитайте в мерії, чим підтвердити сімейний стан.",
+            "fa": "برای ازدواج در فرانسه از ۱۵ فوریهٔ ۲۰۲۳ این گروه از افراد تحت حمایت به گواهی قانون کشور نیاز ندارند. از شهرداری مدارک اثبات وضعیت تأهل را بپرسید."
+          },
+          {
+            "fr": "Si l’acte de naissance est impossible à obtenir, consultez un notaire pour l’acte de notoriété de l’article 71, avec au moins trois témoins et les justificatifs disponibles.",
+            "en": "If it is impossible to obtain the birth record, ask a notary about an Article 71 attestation based on at least three witnesses and any available evidence.",
+            "ar": "إذا استحال الحصول على وثيقة الولادة، راجع كاتب عدل بشأن وثيقة إثبات الشهرة وفق المادة 71، مع ثلاثة شهود على الأقل والوثائق المتاحة.",
+            "uk": "Якщо акт про народження неможливо отримати, зверніться до нотаріуса щодо акта за статтею 71 із щонайменше трьома свідками та наявними доказами.",
+            "fa": "اگر گرفتن سند تولد ناممکن است، دربارهٔ گواهی موضوع مادهٔ ۷۱ با دفتر اسناد رسمی مشورت کنید و دست‌کم سه گواه و مدارک موجود را همراه ببرید."
+          },
+          {
+            "fr": "Si le dossier est bloqué, demandez un écrit de la mairie. Vous pouvez demander au procureur de la République du tribunal judiciaire compétent d’examiner la difficulté d’état civil.",
+            "en": "If blocked, ask the town hall for a written response. You can ask the public prosecutor at the competent court to examine the civil registry issue.",
+            "ar": "إذا تعطل الملف فاطلب رداً مكتوباً من البلدية. يمكنك طلب دراسة إشكال الحالة المدنية من وكيل الجمهورية لدى المحكمة المختصة.",
+            "uk": "Якщо справа зупинилась, попросіть письмову відповідь мерії. Можна звернутися до прокурора при компетентному суді щодо проблеми з реєстрацією.",
+            "fa": "اگر پرونده متوقف شد، پاسخ کتبی شهرداری را بخواهید. می‌توانید بررسی مشکل ثبت احوال را از دادستان دادگاه صالح درخواست کنید."
+          }
+        ],
+        "counter": {
+          "title": "Mariage en France · Protection subsidiaire",
+          "paragraphs": [
+            "Pour le dossier de mariage, l’OFPRA indique de produire un certificat de naissance de moins de trois mois. Pour le mariage en France, l’OFPRA a annoncé la fin de l’exigence du certificat de coutume le 15 février 2023 pour les réfugiés, apatrides et bénéficiaires de la protection subsidiaire. L’Office ne délivre pas de certificat de célibat. Une déclaration sur l’honneur n’emporte pas dispense générale des justificatifs. Le certificat de naissance établi par l’OFPRA relève de l’article L. 121-9 du CESEDA.",
+            "En cas d’impossibilité de se procurer l’acte de naissance, l’article 71 du Code civil permet de produire un acte de notoriété délivré par un notaire ou, à l’étranger, par les autorités diplomatiques ou consulaires françaises compétentes. Il repose sur les déclarations d’au moins trois témoins, ainsi que les autres pièces produites, et mentionne l’identité, la profession et le domicile du futur époux et de ses parents s’ils sont connus, le lieu et, autant que possible, l’époque de la naissance, ainsi que l’empêchement. Les témoins et l’autorité qui le délivre le signent.",
+            "Les articles 63, 70 et 71 du Code civil régissent les pièces du dossier de mariage en France. Si une pièce ou une condition fait difficulté, merci de préciser par écrit les justificatifs recevables. L’officier de l’état civil exerce ses fonctions sous le contrôle du procureur de la République (art. 34-1)."
+          ]
+        },
+        "sources": [
+          "civil",
+          "art71",
+          "wedding",
+          "civilOfpra",
+          "ofpraWedding",
+          "ofpraFaq",
+          "custom"
+        ]
+      },
+      "mariage_etranger": {
+        "authority": {
+          "fr": "Autorité du pays de célébration et consulat de France avant le mariage, puis OFPRA pour la mention sur le certificat de naissance.",
+          "en": "Local authority and French consulate before the wedding, then OFPRA for the annotation on its birth certificate.",
+          "ar": "سلطات بلد الزواج والقنصلية الفرنسية قبله، ثم OFPRA لإضافة بيان الزواج إلى شهادة الولادة.",
+          "uk": "Орган країни укладення шлюбу та французьке консульство до церемонії, потім OFPRA для відмітки в акті про народження.",
+          "fa": "پیش از ازدواج، مقام کشور محل ازدواج و کنسولگری فرانسه؛ سپس OFPRA برای درج ازدواج در سند تولد."
+        },
+        "alert": {
+          "fr": "Évitez de solliciter les autorités du pays d’origine sans avis préalable. Le risque dépend de votre dossier et des motifs de votre protection.",
+          "en": "Avoid approaching the authorities of your country of origin without advice. The risk depends on your case and the grounds for your protection.",
+          "ar": "تجنّب مراجعة سلطات بلد المنشأ قبل استشارة مختص. يتوقف الخطر على ملفك وأسباب الحماية.",
+          "uk": "Перед зверненням до органів країни походження отримайте консультацію. Ризик залежить від справи та підстав захисту.",
+          "fa": "بدون مشورت قبلی به مقامات کشور مبدأ مراجعه نکنید. خطر به پرونده و دلیل حمایت شما بستگی دارد."
+        },
+        "steps": [
+          {
+            "fr": "Avant la célébration, demandez au consulat de France compétent les pièces et la procédure pour obtenir le certificat de capacité à mariage (CCAM). Vérifiez aussi les conditions auprès de l’autorité locale.",
+            "en": "Before the ceremony, ask the competent French consulate what documents and steps are needed for the certificate of capacity to marry (CCAM). Check local requirements as well.",
+            "ar": "قبل الزواج اسأل القنصلية الفرنسية المختصة عن الوثائق والإجراءات للحصول على شهادة الأهلية للزواج (CCAM)، وتحقق من متطلبات السلطة المحلية.",
+            "uk": "До церемонії запитайте в компетентному консульстві Франції про документи та порядок отримання CCAM. Уточніть також місцеві вимоги.",
+            "fa": "پیش از مراسم، مدارک و روند دریافت گواهی صلاحیت ازدواج (CCAM) را از کنسولگری مسئول فرانسه بپرسید. شرایط محل ازدواج را نیز بررسی کنید."
+          },
+          {
+            "fr": "Vérifiez si l’acte de mariage doit être apostillé, légalisé ou s’il est dispensé, selon le pays qui l’a émis. Préparez une traduction française par un traducteur habilité si elle est exigée.",
+            "en": "Check whether the marriage record needs an apostille, legalisation or neither, depending on the issuing country. Arrange a French translation by an authorised translator if required.",
+            "ar": "تحقق مما إذا كانت وثيقة الزواج تحتاج إلى أبوستيل أو تصديق أو معفاة، حسب بلد إصدارها. حضّر ترجمة فرنسية لدى مترجم معتمد إذا طُلبت.",
+            "uk": "Уточніть за країною видачі, чи потрібен апостиль, легалізація або діє звільнення. За вимогою підготуйте переклад французькою в уповноваженого перекладача.",
+            "fa": "بر اساس کشور صادرکننده بررسی کنید سند ازدواج نیاز به آپوستیل، تصدیق یا معافیت دارد. در صورت لزوم ترجمهٔ فرانسوی را از مترجم مجاز بگیرید."
+          },
+          {
+            "fr": "Après la cérémonie, utilisez le formulaire OFPRA d’inscription en marge. Joignez le CCAM, l’acte et sa traduction requise, ainsi que les preuves de votre présence à la cérémonie. Conservez titres de transport et tampons d’entrée et de sortie.",
+            "en": "After the ceremony, use OFPRA’s annotation form. Include the CCAM, the record and required translation, and proof that you attended in person. Keep travel tickets and entry and exit stamps.",
+            "ar": "بعد الزواج استخدم نموذج OFPRA لإضافة البيان الهامشي. أرفق شهادة الأهلية، والعقد وترجمته المطلوبة وأدلة حضورك. احتفظ بتذاكر السفر وأختام الدخول والخروج.",
+            "uk": "Після церемонії подайте форму OFPRA для відмітки. Додайте CCAM, акт і потрібний переклад та докази особистої участі. Збережіть квитки й штампи про в’їзд і виїзд.",
+            "fa": "پس از مراسم فرم درج حاشیه‌ای OFPRA را پر کنید. CCAM، سند و ترجمهٔ لازم و مدرک حضور خود را پیوست کنید. بلیت‌ها و مهرهای ورود و خروج را نگه دارید."
+          }
+        ],
+        "counter": {
+          "title": "CCAM et mention du mariage célébré à l’étranger · Protection subsidiaire",
+          "paragraphs": [
+            "Le parcours publié par l’OFPRA prévoit une démarche préalable auprès du poste français du lieu de célébration pour le CCAM (dossier prévu à l’article 63 du Code civil), puis une demande de mention en marge du certificat OFPRA, avec le CCAM, l’acte étranger, la traduction requise et la preuve de comparution personnelle. L’OFPRA ne délivre alors ni certificat de mariage ni livret de famille.",
+            "Depuis le 1er mai 2026, l’OFPRA demande l’authentification des actes publics étrangers pour certaines démarches dont le mariage à l’étranger, lorsque la réglementation l’exige. Cette formalité ne doit jamais conduire la personne protégée à se rapprocher des autorités de son pays d’origine. Pour l’authentification à l’étranger d’un acte français, le notariat est compétent pour l’apostille depuis le 1er mai 2025 et pour la légalisation depuis le 1er septembre 2025, selon la formalité exigée.",
+            "La mention au dossier OFPRA est distincte de la transcription française prévue à l’article 171-5 lorsqu’un époux est français."
+          ]
+        },
+        "sources": [
+          "ofpraWedding",
+          "apostille",
+          "foreignAuth",
+          "countryAuth",
+          "frenchAuth",
+          "civil",
+          "civilOfpra",
+          "transcript"
+        ]
+      },
+      "demande_consulat_origine": {
+        "authority": {
+          "fr": "Service qui exige la pièce, et OFPRA pour l’état civil relevant de sa compétence.",
+          "en": "The office requesting the document, and OFPRA for civil records within its remit.",
+          "ar": "الجهة التي تطلب الوثيقة وOFPRA لوثائق الحالة المدنية الداخلة في اختصاصه.",
+          "uk": "Установа, що вимагає документ, та OFPRA щодо актів у межах його повноважень.",
+          "fa": "ادارهٔ درخواست‌کننده و OFPRA برای اسناد ثبت احوال در حوزهٔ صلاحیتش."
+        },
+        "alert": {
+          "fr": "Évitez de solliciter les autorités du pays d’origine sans avis préalable. Le risque dépend de votre dossier et des motifs de votre protection.",
+          "en": "Avoid approaching the authorities of your country of origin without advice. The risk depends on your case and the grounds for your protection.",
+          "ar": "تجنّب مراجعة سلطات بلد المنشأ قبل استشارة مختص. يتوقف الخطر على ملفك وأسباب الحماية.",
+          "uk": "Перед зверненням до органів країни походження отримайте консультацію. Ризик залежить від справи та підстав захисту.",
+          "fa": "بدون مشورت قبلی به مقامات کشور مبدأ مراجعه نکنید. خطر به پرونده و دلیل حمایت شما بستگی دارد."
+        },
+        "steps": [
+          {
+            "fr": "Présentez la décision ou le justificatif de protection, et l’acte OFPRA s’il répond à la demande. Pour un contrôle d’identité, vérifiez les justificatifs admis par le service concerné.",
+            "en": "Show proof of protection and an OFPRA record if it meets the request. For identity verification, check which documents the office accepts.",
+            "ar": "أبرز قرار الحماية أو ما يثبتها، ووثيقة OFPRA إذا كانت تلبي الطلب. للتحقق من الهوية، اسأل الجهة عن المستندات المقبولة.",
+            "uk": "Покажіть доказ захисту й акт OFPRA, якщо він відповідає вимозі. Для встановлення особи з’ясуйте, які документи приймає установа.",
+            "fa": "مدرک حمایت و در صورت ارتباط سند OFPRA را نشان دهید. برای احراز هویت، مدارک پذیرفته‌شدهٔ همان اداره را بررسی کنید."
+          },
+          {
+            "fr": "Demandez le nom précis de la pièce, le fondement de la demande et les pièces de remplacement recevables pour cette démarche. Demandez une réponse écrite si le blocage persiste.",
+            "en": "Ask for the exact document, the basis for the request, and acceptable alternatives for this procedure. Ask for a written response if the issue persists.",
+            "ar": "اطلب اسم الوثيقة على وجه الدقة وأساس الطلب والبدائل المقبولة لهذه المعاملة. اطلب رداً مكتوباً إذا استمر التعطيل.",
+            "uk": "Уточніть точну назву документа, підставу вимоги й прийнятні заміни для цієї процедури. Якщо проблема лишається, попросіть письмову відповідь.",
+            "fa": "نام دقیق مدرک، مبنای درخواست و جایگزین‌های پذیرفتنی برای همان کار را بپرسید. اگر مشکل باقی ماند، پاسخ کتبی بگیرید."
+          }
+        ],
+        "counter": {
+          "title": "Pièce du pays d’origine · Protection subsidiaire",
+          "paragraphs": [
+            "En application de l’article L. 121-9 du CESEDA, les actes et documents établis par l’OFPRA dans son champ de compétence ont la valeur d’actes authentiques. Merci de préciser la pièce exacte exigée, son fondement et les justificatifs alternatifs recevables pour la démarche concernée. Les règles de vérification de l’identité restent propres à la démarche.",
+            "La cessation de la protection subsidiaire relève de l’article L. 512-3 du CESEDA, notamment lorsque les circonstances ayant justifié la protection ont cessé ou changé de manière significative et durable, sous réserve de l’exception prévue par le texte. Il convient d’apprécier la situation avant toute démarche auprès des autorités du pays d’origine.",
+            "En cas de refus d’ouverture d’un compte, la procédure du droit au compte peut être examinée si ses conditions sont réunies."
+          ]
+        },
+        "sources": [
+          "civilOfpra",
+          "endSub",
+          "ofpraWedding",
+          "rights",
+          "bank"
+        ]
+      },
+      "titre_voyage": {
+        "authority": {
+          "fr": "Préfecture du domicile, demande sur l’ANEF.",
+          "en": "Local prefecture, application through ANEF.",
+          "ar": "المحافظة المختصة بمحل السكن، والطلب عبر ANEF.",
+          "uk": "Префектура за місцем проживання, заява через ANEF.",
+          "fa": "پرفکتور محل سکونت، درخواست از طریق ANEF."
+        },
+        "alert": {
+          "fr": "Vérifiez les pays exclus inscrits sur le titre, les visas du pays de destination et de transit, et les pièces de retour en France.",
+          "en": "Check the countries excluded on the document, visas for destination and transit, and the documents required to return to France.",
+          "ar": "تحقق من البلدان المستثناة في الوثيقة وتأشيرات المقصد والعبور ووثائق العودة إلى فرنسا.",
+          "uk": "Перевірте виключені країни у проїзному документі, візи для країни призначення й транзиту та документи для повернення до Франції.",
+          "fa": "کشورهای مستثنا روی سند، ویزاهای مقصد و ترانزیت و مدارک لازم برای بازگشت به فرانسه را بررسی کنید."
+        },
+        "steps": [
+          {
+            "fr": "Déposez votre demande de titre de voyage sur l’ANEF. Préparez le titre de séjour valide, la décision de protection, le justificatif de domicile et les photos selon les instructions.",
+            "en": "Apply for a travel document through ANEF. Prepare your valid residence permit, protection decision, address evidence and photographs as instructed.",
+            "ar": "قدّم طلب وثيقة السفر عبر ANEF. جهز تصريح الإقامة الساري وقرار الحماية وإثبات السكن والصور وفق التعليمات.",
+            "uk": "Подайте заяву на проїзний документ через ANEF. Підготуйте чинну посвідку, рішення про захист, підтвердження адреси та фото за інструкціями.",
+            "fa": "در ANEF درخواست سند سفر ثبت کنید. کارت اقامت معتبر، تصمیم حمایت، مدرک نشانی و عکس را طبق راهنما آماده کنید."
+          },
+          {
+            "fr": "Pour un blocage ANEF, conservez la référence du dossier et contactez l’assistance ANEF ou le point d’accueil numérique de la préfecture. Demandez par écrit la pièce qui manque.",
+            "en": "For an ANEF issue, keep your case reference and contact ANEF support or the prefecture’s digital help desk. Ask in writing which document is missing.",
+            "ar": "إذا تعطل الطلب في ANEF احتفظ بمرجع الملف واتصل بالدعم أو بنقطة المساعدة الرقمية في المحافظة. اطلب تحديد الوثيقة الناقصة كتابياً.",
+            "uk": "У разі проблеми з ANEF збережіть номер справи й зверніться до підтримки ANEF або пункту цифрової допомоги префектури. Письмово запитайте, якого документа бракує.",
+            "fa": "اگر در ANEF به مشکل خوردید، شمارهٔ پرونده را نگه دارید و با پشتیبانی یا مرکز کمک دیجیتال پرفکتور تماس بگیرید. مدرک ناقص را کتبی بپرسید."
+          }
+        ],
+        "counter": {
+          "title": "Titre d’identité et de voyage (TIV) · Protection subsidiaire",
+          "paragraphs": [
+            "L’article L. 561-10 du CESEDA prévoit, pour le bénéficiaire du statut concerné muni d’un titre de séjour en cours de validité et toujours sous protection de l’OFPRA, la délivrance possible de ce document, sous réserve notamment des motifs impérieux de sécurité nationale ou d’ordre public.",
+            "L’article L. 561-1 concerne le titre de séjour. Le titre de voyage relève des dispositions distinctes de la section 4. Merci d’indiquer la pièce manquante ou la suite réservée à la demande ANEF. Les restrictions territoriales figurant sur le titre, les visas et les conditions du retour restent à vérifier."
+          ]
+        },
+        "sources": [
+          "travelCode",
+          "travelSub",
+          "tiv",
+          "reentry"
+        ]
+      }
+    },
+    "protection_temporaire": {
+      "mariage_france": {
+        "authority": {
+          "fr": "Mairie du mariage et, en cas d’impossibilité d’obtenir l’acte, notaire.",
+          "en": "Wedding town hall and, if the record cannot be obtained, a notary.",
+          "ar": "بلدية الزواج وكاتب عدل إذا تعذّر الحصول على الوثيقة.",
+          "uk": "Мерія за місцем шлюбу та, якщо акт неможливо отримати, нотаріус.",
+          "fa": "شهرداری محل ازدواج و در صورت ناممکن بودن دریافت سند، دفتر اسناد رسمی."
+        },
+        "alert": {
+          "fr": "La protection temporaire ne donne pas accès à la reconstitution de l’état civil par l’OFPRA à ce seul titre.",
+          "en": "Temporary protection alone does not give access to OFPRA’s civil record reconstruction service.",
+          "ar": "الحماية المؤقتة وحدها لا تتيح إعادة إنشاء سجلات الحالة المدنية لدى OFPRA.",
+          "uk": "Сам тимчасовий захист не дає права на поновлення актів цивільного стану через OFPRA.",
+          "fa": "حمایت موقت به‌تنهایی حق بازسازی اسناد ثبت احوال نزد OFPRA را ایجاد نمی‌کند."
+        },
+        "steps": [
+          {
+            "fr": "Présentez un extrait avec filiation récent. Pour un acte étranger, le délai est en principe de six mois, sauf si le système du pays ne prévoit pas la mise à jour des actes. Demandez à la mairie comment justifier cette exception.",
+            "en": "Provide a recent birth extract naming the parents. Foreign extracts generally must be no more than six months old, except when the issuing country has no system for updating records. Ask the town hall how to evidence the exception.",
+            "ar": "قدّم مستخرج ولادة حديثاً بأسماء الوالدين. الحد عادة ستة أشهر للمستخرج الأجنبي إلا إذا كان نظام البلد لا يحدّث السجلات. اسأل البلدية عن إثبات الاستثناء.",
+            "uk": "Подайте свіжий витяг із зазначенням батьків. Іноземний витяг зазвичай має бути не старшим за шість місяців, крім випадків, коли в країні не оновлюють акти. Уточніть у мерії, як підтвердити виняток.",
+            "fa": "رونوشت تازهٔ تولد با نام والدین ارائه کنید. سند خارجی معمولاً باید حداکثر شش ماهه باشد، مگر نظام کشور صادرکننده سندها را به‌روز نکند. شیوهٔ اثبات استثنا را از شهرداری بپرسید."
+          },
+          {
+            "fr": "Si l’acte de naissance est impossible à obtenir, consultez un notaire pour l’acte de notoriété de l’article 71, avec au moins trois témoins et les justificatifs disponibles.",
+            "en": "If it is impossible to obtain the birth record, ask a notary about an Article 71 attestation based on at least three witnesses and any available evidence.",
+            "ar": "إذا استحال الحصول على وثيقة الولادة، راجع كاتب عدل بشأن وثيقة إثبات الشهرة وفق المادة 71، مع ثلاثة شهود على الأقل والوثائق المتاحة.",
+            "uk": "Якщо акт про народження неможливо отримати, зверніться до нотаріуса щодо акта за статтею 71 із щонайменше трьома свідками та наявними доказами.",
+            "fa": "اگر گرفتن سند تولد ناممکن است، دربارهٔ گواهی موضوع مادهٔ ۷۱ با دفتر اسناد رسمی مشورت کنید و دست‌کم سه گواه و مدارک موجود را همراه ببرید."
+          },
+          {
+            "fr": "Si le dossier est bloqué, demandez un écrit de la mairie. Vous pouvez demander au procureur de la République du tribunal judiciaire compétent d’examiner la difficulté d’état civil.",
+            "en": "If blocked, ask the town hall for a written response. You can ask the public prosecutor at the competent court to examine the civil registry issue.",
+            "ar": "إذا تعطل الملف فاطلب رداً مكتوباً من البلدية. يمكنك طلب دراسة إشكال الحالة المدنية من وكيل الجمهورية لدى المحكمة المختصة.",
+            "uk": "Якщо справа зупинилась, попросіть письмову відповідь мерії. Можна звернутися до прокурора при компетентному суді щодо проблеми з реєстрацією.",
+            "fa": "اگر پرونده متوقف شد، پاسخ کتبی شهرداری را بخواهید. می‌توانید بررسی مشکل ثبت احوال را از دادستان دادگاه صالح درخواست کنید."
+          }
+        ],
+        "counter": {
+          "title": "Mariage en France et preuve de naissance · Protection temporaire",
+          "paragraphs": [
+            "Les articles 63, 70 et 71 du Code civil régissent les pièces du dossier de mariage en France. Si une pièce ou une condition fait difficulté, merci de préciser par écrit les justificatifs recevables. L’officier de l’état civil exerce ses fonctions sous le contrôle du procureur de la République (art. 34-1).",
+            "L’article 70 prévoit un extrait avec filiation de trois mois maximum s’il est délivré par un officier de l’état civil français et, si l’acte n’est pas détenu par un officier français, de six mois maximum, sauf lorsque le système étranger ne prévoit pas la mise à jour des actes. Un conflit armé ne constitue pas, à lui seul, une dispense générale de délai.",
+            "En cas d’impossibilité de se procurer l’acte de naissance, l’article 71 du Code civil permet de produire un acte de notoriété délivré par un notaire ou, à l’étranger, par les autorités diplomatiques ou consulaires françaises compétentes. Il repose sur les déclarations d’au moins trois témoins, ainsi que les autres pièces produites, et mentionne l’identité, la profession et le domicile du futur époux et de ses parents s’ils sont connus, le lieu et, autant que possible, l’époque de la naissance, ainsi que l’empêchement. Les témoins et l’autorité qui le délivre le signent.",
+            "Une autorisation provisoire de séjour liée à la protection temporaire (art. L. 581-3 du CESEDA) ne déclenche pas la reconstitution de l’état civil par l’OFPRA."
+          ]
+        },
+        "sources": [
+          "civil",
+          "art71",
+          "wedding",
+          "civilOfpra",
+          "temp",
+          "comparison"
+        ]
+      },
+      "mariage_etranger": {
+        "authority": {
+          "fr": "Autorité d’état civil du pays de célébration. Consulat de France si l’un des futurs époux est français.",
+          "en": "Civil registry in the country of celebration. French consulate if either partner is French.",
+          "ar": "سلطة الحالة المدنية في بلد الزواج. القنصلية الفرنسية إذا كان أحد الطرفين فرنسياً.",
+          "uk": "Орган реєстрації актів у країні укладення шлюбу. Консульство Франції, якщо один із майбутніх подружжя — громадянин Франції.",
+          "fa": "ادارهٔ ثبت احوال کشور محل ازدواج. اگر یکی از زوجین فرانسوی است، کنسولگری فرانسه."
+        },
+        "alert": {
+          "fr": "Vérifiez les pièces et les formalités avant de fixer la date du mariage : elles dépendent du pays et de la nationalité des futurs époux.",
+          "en": "Check documents and formalities before setting a date. Requirements depend on the country and each partner’s nationality.",
+          "ar": "تحقق من الوثائق والإجراءات قبل تحديد الموعد، فهي تختلف بحسب البلد وجنسية الزوجين.",
+          "uk": "Уточніть документи й формальності до призначення дати. Вимоги залежать від країни й громадянства обох партнерів.",
+          "fa": "پیش از تعیین تاریخ، مدارک و تشریفات را بررسی کنید. شرایط به کشور و تابعیت دو نفر بستگی دارد."
+        },
+        "steps": [
+          {
+            "fr": "Demandez à l’autorité du pays de célébration les justificatifs d’identité, de naissance et de capacité requis. Si l’un des futurs époux est français, demandez aussi le CCAM au consulat de France.",
+            "en": "Ask the local authority for its identity, birth and marriage capacity requirements. If either partner is French, also ask the French consulate for a CCAM.",
+            "ar": "اسأل السلطة المحلية عن وثائق الهوية والولادة والأهلية المطلوبة. إذا كان أحد الطرفين فرنسياً فاطلب أيضاً شهادة الأهلية من القنصلية الفرنسية.",
+            "uk": "Уточніть у місцевого органу вимоги до документів про особу, народження й шлюбну правоздатність. Якщо один із партнерів є громадянином Франції, попросіть також CCAM у консульстві Франції.",
+            "fa": "مدارک هویت، تولد و صلاحیت لازم را از مقام محل ازدواج بپرسید. اگر یکی از زوجین فرانسوی است، CCAM را نیز از کنسولگری فرانسه بخواهید."
+          },
+          {
+            "fr": "Vérifiez si l’acte de mariage doit être apostillé, légalisé ou s’il est dispensé, selon le pays qui l’a émis. Préparez une traduction française par un traducteur habilité si elle est exigée.",
+            "en": "Check whether the marriage record needs an apostille, legalisation or neither, depending on the issuing country. Arrange a French translation by an authorised translator if required.",
+            "ar": "تحقق مما إذا كانت وثيقة الزواج تحتاج إلى أبوستيل أو تصديق أو معفاة، حسب بلد إصدارها. حضّر ترجمة فرنسية لدى مترجم معتمد إذا طُلبت.",
+            "uk": "Уточніть за країною видачі, чи потрібен апостиль, легалізація або діє звільнення. За вимогою підготуйте переклад французькою в уповноваженого перекладача.",
+            "fa": "بر اساس کشور صادرکننده بررسی کنید سند ازدواج نیاز به آپوستیل، تصدیق یا معافیت دارد. در صورت لزوم ترجمهٔ فرانسوی را از مترجم مجاز بگیرید."
+          },
+          {
+            "fr": "Si l’un des époux est français, demandez la transcription auprès du service français compétent pour le lieu du mariage. Sinon, présentez l’acte étranger et les pièces requises au service français qui en a besoin.",
+            "en": "If either spouse is French, request transcription from the French office responsible for the wedding location. Otherwise, present the foreign record and required documents to the French office that needs them.",
+            "ar": "إذا كان أحد الزوجين فرنسياً، اطلب تسجيل العقد لدى الجهة الفرنسية المختصة بمكان الزواج. وإلا فقدم العقد الأجنبي والوثائق اللازمة للجهة الفرنسية التي تحتاجها.",
+            "uk": "Якщо один із подружжя є громадянином Франції, подайте заяву на внесення акта до французького реєстру до компетентної служби. В інших випадках подайте іноземний акт і потрібні документи установі, яка їх потребує.",
+            "fa": "اگر یکی از زوجین فرانسوی است، ثبت سند را از ادارهٔ فرانسوی مسئول محل ازدواج درخواست کنید. در غیر این صورت سند خارجی و مدارک لازم را به ادارهٔ متقاضی فرانسوی بدهید."
+          },
+          {
+            "fr": "Vérifiez la validité de votre passeport ou document de voyage et de votre APS jusqu’au retour. Si une pièce manque ou doit expirer, demandez à la préfecture quelles formalités de retour s’appliquent à votre situation.",
+            "en": "Check that your passport or travel document and APS remain valid through your return. If a document is missing or expiring, ask the prefecture what return formalities apply to your situation.",
+            "ar": "تحقق من سريان جوازك أو وثيقة سفرك وAPS حتى العودة. إذا كانت وثيقة ناقصة أو ستنتهي، فاسأل المحافظة عن إجراءات العودة لحالتك.",
+            "uk": "Перевірте, чи паспорт або проїзний документ та APS чинні до повернення. Якщо документа бракує чи його строк спливає, уточніть у префектурі умови повернення у вашій ситуації.",
+            "fa": "بررسی کنید گذرنامه یا سند سفر و APS تا بازگشت معتبر باشند. اگر مدرکی ندارید یا منقضی می‌شود، از پرفکتور تشریفات بازگشت مربوط به وضعیتتان را بپرسید."
+          }
+        ],
+        "counter": {
+          "title": "Mariage devant une autorité étrangère · Protection temporaire",
+          "paragraphs": [
+            "L’autorité locale précise les conditions et le dossier de célébration. Si les deux futurs époux sont étrangers, le CCAM et la transcription des articles 171-2 et 171-5 ne découlent pas de ce seul mariage. L’acte étranger peut être présenté en France dans les conditions de l’article 47 du Code civil. Si l’un des époux est français, les formalités françaises des articles 171-2 et 171-5 sont à examiner.",
+            "L’authentification de l’acte étranger dépend du pays d’émission et des textes applicables : apostille délivrée par l’autorité désignée, légalisation suivant le circuit applicable, ou dispense. Une traduction par un traducteur habilité peut être exigée.",
+            "Une autorisation provisoire de séjour liée à la protection temporaire (art. L. 581-3 du CESEDA) ne déclenche pas la reconstitution de l’état civil par l’OFPRA.",
+            "Les conditions de sortie et de retour doivent être vérifiées séparément."
+          ]
+        },
+        "sources": [
+          "civil",
+          "ccam",
+          "transcript",
+          "abroad",
+          "foreignAuth",
+          "countryAuth",
+          "reentry",
+          "temp",
+          "comparison"
+        ]
+      },
+      "demande_consulat_origine": {
+        "authority": {
+          "fr": "Service qui demande la pièce. En cas de risque, association spécialisée ou avocat avant tout contact.",
+          "en": "The office requesting the document. If there is a risk, speak to a specialist organisation or lawyer before making contact.",
+          "ar": "الجهة التي تطلب الوثيقة. عند وجود خطر استشر جمعية مختصة أو محامياً قبل أي اتصال.",
+          "uk": "Установа, що просить документ. Якщо є ризик, зверніться до профільної організації чи адвоката перед контактом.",
+          "fa": "ادارهٔ درخواست‌کننده. در صورت خطر، پیش از تماس با نهاد تخصصی یا وکیل مشورت کنید."
+        },
+        "alert": {
+          "fr": "La protection temporaire ne donne pas accès à la reconstitution de l’état civil par l’OFPRA à ce seul titre.",
+          "en": "Temporary protection alone does not give access to OFPRA’s civil record reconstruction service.",
+          "ar": "الحماية المؤقتة وحدها لا تتيح إعادة إنشاء سجلات الحالة المدنية لدى OFPRA.",
+          "uk": "Сам тимчасовий захист не дає права на поновлення актів цивільного стану через OFPRA.",
+          "fa": "حمایت موقت به‌تنهایی حق بازسازی اسناد ثبت احوال نزد OFPRA را ایجاد نمی‌کند."
+        },
+        "steps": [
+          {
+            "fr": "Présentez l’APS et les justificatifs déjà en votre possession, selon l’objet de la démarche. Si une nouvelle pièce vous met en danger, demandez conseil avant de la solliciter.",
+            "en": "Show your APS and documents you already have, as appropriate to the procedure. Get advice first if requesting a new document could put you at risk.",
+            "ar": "قدّم تصريح APS والمستندات التي بحوزتك بحسب نوع المعاملة. استشر مختصاً قبل طلب وثيقة جديدة إذا كان ذلك يعرضك للخطر.",
+            "uk": "Подайте APS та наявні документи відповідно до мети звернення. Якщо отримання нового документа може бути небезпечним, спочатку порадьтеся з фахівцем.",
+            "fa": "بنا بر نوع کار، APS و مدارک موجود را ارائه دهید. اگر گرفتن مدرک تازه می‌تواند خطرناک باشد، ابتدا مشورت کنید."
+          },
+          {
+            "fr": "Demandez le nom précis de la pièce, le fondement de la demande et les pièces de remplacement recevables pour cette démarche. Demandez une réponse écrite si le blocage persiste.",
+            "en": "Ask for the exact document, the basis for the request, and acceptable alternatives for this procedure. Ask for a written response if the issue persists.",
+            "ar": "اطلب اسم الوثيقة على وجه الدقة وأساس الطلب والبدائل المقبولة لهذه المعاملة. اطلب رداً مكتوباً إذا استمر التعطيل.",
+            "uk": "Уточніть точну назву документа, підставу вимоги й прийнятні заміни для цієї процедури. Якщо проблема лишається, попросіть письмову відповідь.",
+            "fa": "نام دقیق مدرک، مبنای درخواست و جایگزین‌های پذیرفتنی برای همان کار را بپرسید. اگر مشکل باقی ماند، پاسخ کتبی بگیرید."
+          }
+        ],
+        "counter": {
+          "title": "Justificatif demandé par un service · Protection temporaire",
+          "paragraphs": [
+            "Merci de préciser par écrit la pièce demandée, le fondement de l’exigence et les autres justificatifs recevables au regard de la démarche.",
+            "Une autorisation provisoire de séjour liée à la protection temporaire (art. L. 581-3 du CESEDA) ne déclenche pas la reconstitution de l’état civil par l’OFPRA.",
+            "L’article L. 121-9 du CESEDA ne confère pas à l’OFPRA une compétence générale pour reconstituer l’état civil de toute personne étrangère.",
+            "Lorsqu’un contact avec les autorités étrangères présente un risque, il convient de rechercher d’abord les pièces de remplacement recevables pour cette démarche."
+          ]
+        },
+        "sources": [
+          "civilOfpra",
+          "temp",
+          "comparison"
+        ]
+      },
+      "titre_voyage": {
+        "authority": {
+          "fr": "Préfecture pour le droit au retour. Vérifiez aussi les conditions auprès des autorités du pays de destination.",
+          "en": "Prefecture for your right to return. Check conditions with the destination country’s authorities as well.",
+          "ar": "المحافظة للتحقق من حق العودة. تحقق أيضاً من الشروط لدى سلطات بلد المقصد.",
+          "uk": "Префектура щодо права на повернення. Перевірте також вимоги країни призначення.",
+          "fa": "پرفکتور برای حق بازگشت. شرایط را نزد مقام‌های کشور مقصد نیز بررسی کنید."
+        },
+        "alert": {
+          "fr": "L’APS n’est pas un passeport. Vérifiez l’admission dans chaque pays et les conditions du retour avant de partir.",
+          "en": "An APS is not a passport. Check entry requirements for each country and the conditions for returning before travelling.",
+          "ar": "تصريح APS ليس جواز سفر. تحقق من شروط الدخول إلى كل بلد وشروط العودة قبل المغادرة.",
+          "uk": "APS не є паспортом. До виїзду перевірте правила в’їзду до кожної країни й умови повернення.",
+          "fa": "APS گذرنامه نیست. پیش از سفر، شرایط ورود به هر کشور و بازگشت را بررسی کنید."
+        },
+        "steps": [
+          {
+            "fr": "Vérifiez la validité de votre passeport ou document de voyage et de votre APS jusqu’au retour. Si une pièce manque ou doit expirer, demandez à la préfecture quelles formalités de retour s’appliquent à votre situation.",
+            "en": "Check that your passport or travel document and APS remain valid through your return. If a document is missing or expiring, ask the prefecture what return formalities apply to your situation.",
+            "ar": "تحقق من سريان جوازك أو وثيقة سفرك وAPS حتى العودة. إذا كانت وثيقة ناقصة أو ستنتهي، فاسأل المحافظة عن إجراءات العودة لحالتك.",
+            "uk": "Перевірте, чи паспорт або проїзний документ та APS чинні до повернення. Якщо документа бракує чи його строк спливає, уточніть у префектурі умови повернення у вашій ситуації.",
+            "fa": "بررسی کنید گذرنامه یا سند سفر و APS تا بازگشت معتبر باشند. اگر مدرکی ندارید یا منقضی می‌شود، از پرفکتور تشریفات بازگشت مربوط به وضعیتتان را بپرسید."
+          }
+        ],
+        "counter": {
+          "title": "Document de voyage et retour en France · Protection temporaire",
+          "paragraphs": [
+            "L’APS délivrée au titre de l’article L. 581-3 du CESEDA est un document de séjour. Elle ne constitue pas un document de voyage et ne donne pas droit, à elle seule, au TVR ou au TIV.",
+            "Avant le départ, merci de vérifier le document de voyage, les conditions d’entrée et de transit ainsi que celles du retour en France au regard de la situation individuelle."
+          ]
+        },
+        "sources": [
+          "temp",
+          "comparison",
+          "travelCode",
+          "reentry"
+        ]
+      }
+    },
+    "demandeur_asile": {
+      "mariage_france": {
+        "authority": {
+          "fr": "Mairie du mariage et, en cas d’impossibilité d’obtenir l’acte, notaire.",
+          "en": "Wedding town hall and, if the record cannot be obtained, a notary.",
+          "ar": "بلدية الزواج وكاتب عدل إذا تعذّر الحصول على الوثيقة.",
+          "uk": "Мерія за місцем шлюбу та, якщо акт неможливо отримати, нотаріус.",
+          "fa": "شهرداری محل ازدواج و در صورت ناممکن بودن دریافت سند، دفتر اسناد رسمی."
+        },
+        "alert": {
+          "fr": "Avant de contacter les autorités que vous dites craindre, demandez conseil. L’instruction de votre demande d’asile se fait de manière confidentielle.",
+          "en": "Get advice before contacting the authorities you say you fear. Your asylum application is examined confidentially.",
+          "ar": "استشر مختصاً قبل الاتصال بالسلطات التي تقول إنك تخشاها. يُدرس طلب لجوئك بسرية.",
+          "uk": "Порадьтеся з фахівцем перед зверненням до органів, яких ви побоюєтесь. Вашу заяву про притулок розглядають конфіденційно.",
+          "fa": "پیش از تماس با مقام‌هایی که از آن‌ها بیم دارید، مشورت کنید. درخواست پناهندگی محرمانه بررسی می‌شود."
+        },
+        "steps": [
+          {
+            "fr": "Présentez un extrait avec filiation récent. Pour un acte étranger, le délai est en principe de six mois, sauf si le système du pays ne prévoit pas la mise à jour des actes. Demandez à la mairie comment justifier cette exception.",
+            "en": "Provide a recent birth extract naming the parents. Foreign extracts generally must be no more than six months old, except when the issuing country has no system for updating records. Ask the town hall how to evidence the exception.",
+            "ar": "قدّم مستخرج ولادة حديثاً بأسماء الوالدين. الحد عادة ستة أشهر للمستخرج الأجنبي إلا إذا كان نظام البلد لا يحدّث السجلات. اسأل البلدية عن إثبات الاستثناء.",
+            "uk": "Подайте свіжий витяг із зазначенням батьків. Іноземний витяг зазвичай має бути не старшим за шість місяців, крім випадків, коли в країні не оновлюють акти. Уточніть у мерії, як підтвердити виняток.",
+            "fa": "رونوشت تازهٔ تولد با نام والدین ارائه کنید. سند خارجی معمولاً باید حداکثر شش ماهه باشد، مگر نظام کشور صادرکننده سندها را به‌روز نکند. شیوهٔ اثبات استثنا را از شهرداری بپرسید."
+          },
+          {
+            "fr": "Si l’acte de naissance est impossible à obtenir, consultez un notaire pour l’acte de notoriété de l’article 71, avec au moins trois témoins et les justificatifs disponibles.",
+            "en": "If it is impossible to obtain the birth record, ask a notary about an Article 71 attestation based on at least three witnesses and any available evidence.",
+            "ar": "إذا استحال الحصول على وثيقة الولادة، راجع كاتب عدل بشأن وثيقة إثبات الشهرة وفق المادة 71، مع ثلاثة شهود على الأقل والوثائق المتاحة.",
+            "uk": "Якщо акт про народження неможливо отримати, зверніться до нотаріуса щодо акта за статтею 71 із щонайменше трьома свідками та наявними доказами.",
+            "fa": "اگر گرفتن سند تولد ناممکن است، دربارهٔ گواهی موضوع مادهٔ ۷۱ با دفتر اسناد رسمی مشورت کنید و دست‌کم سه گواه و مدارک موجود را همراه ببرید."
+          },
+          {
+            "fr": "Si le dossier est bloqué, demandez un écrit de la mairie. Vous pouvez demander au procureur de la République du tribunal judiciaire compétent d’examiner la difficulté d’état civil.",
+            "en": "If blocked, ask the town hall for a written response. You can ask the public prosecutor at the competent court to examine the civil registry issue.",
+            "ar": "إذا تعطل الملف فاطلب رداً مكتوباً من البلدية. يمكنك طلب دراسة إشكال الحالة المدنية من وكيل الجمهورية لدى المحكمة المختصة.",
+            "uk": "Якщо справа зупинилась, попросіть письмову відповідь мерії. Можна звернутися до прокурора при компетентному суді щодо проблеми з реєстрацією.",
+            "fa": "اگر پرونده متوقف شد، پاسخ کتبی شهرداری را بخواهید. می‌توانید بررسی مشکل ثبت احوال را از دادستان دادگاه صالح درخواست کنید."
+          }
+        ],
+        "counter": {
+          "title": "Mariage en France et preuve de naissance · Demande d’asile en cours",
+          "paragraphs": [
+            "Les articles 63, 70 et 71 du Code civil régissent les pièces du dossier de mariage en France. Si une pièce ou une condition fait difficulté, merci de préciser par écrit les justificatifs recevables. L’officier de l’état civil exerce ses fonctions sous le contrôle du procureur de la République (art. 34-1).",
+            "L’article 70 prévoit un extrait avec filiation de trois mois maximum s’il est délivré par un officier de l’état civil français et, si l’acte n’est pas détenu par un officier français, de six mois maximum, sauf lorsque le système étranger ne prévoit pas la mise à jour des actes. Un conflit armé ne constitue pas, à lui seul, une dispense générale de délai.",
+            "En cas d’impossibilité de se procurer l’acte de naissance, l’article 71 du Code civil permet de produire un acte de notoriété délivré par un notaire ou, à l’étranger, par les autorités diplomatiques ou consulaires françaises compétentes. Il repose sur les déclarations d’au moins trois témoins, ainsi que les autres pièces produites, et mentionne l’identité, la profession et le domicile du futur époux et de ses parents s’ils sont connus, le lieu et, autant que possible, l’époque de la naissance, ainsi que l’empêchement. Les témoins et l’autorité qui le délivre le signent.",
+            "L’attestation de demande d’asile prévue à l’article L. 521-7 du CESEDA ne vaut pas décision de protection et n’ouvre pas, à elle seule, la reconstitution des actes par l’OFPRA."
+          ]
+        },
+        "sources": [
+          "civil",
+          "art71",
+          "wedding",
+          "civilOfpra",
+          "asylumCert",
+          "asylum"
+        ]
+      },
+      "mariage_etranger": {
+        "authority": {
+          "fr": "Autorité d’état civil du pays de célébration. Consulat de France si l’un des futurs époux est français.",
+          "en": "Civil registry in the country of celebration. French consulate if either partner is French.",
+          "ar": "سلطة الحالة المدنية في بلد الزواج. القنصلية الفرنسية إذا كان أحد الطرفين فرنسياً.",
+          "uk": "Орган реєстрації актів у країні укладення шлюбу. Консульство Франції, якщо один із майбутніх подружжя — громадянин Франції.",
+          "fa": "ادارهٔ ثبت احوال کشور محل ازدواج. اگر یکی از زوجین فرانسوی است، کنسولگری فرانسه."
+        },
+        "alert": {
+          "fr": "L’attestation de demande d’asile ne garantit pas votre retour en France. Reportez votre départ tant que le droit au retour n’a pas été vérifié.",
+          "en": "An asylum application certificate does not guarantee re-entry to France. Postpone departure until your right to return is confirmed.",
+          "ar": "شهادة طلب اللجوء لا تضمن العودة إلى فرنسا. أجّل المغادرة حتى يتم التحقق من حق العودة.",
+          "uk": "Довідка про подання заяви про притулок не гарантує повернення до Франції. Відкладіть поїздку, доки не перевірите право на повернення.",
+          "fa": "گواهی درخواست پناهندگی بازگشت به فرانسه را تضمین نمی‌کند. سفر را تا بررسی حق بازگشت به تعویق بیندازید."
+        },
+        "steps": [
+          {
+            "fr": "Demandez à l’autorité du pays de célébration les justificatifs d’identité, de naissance et de capacité requis. Si l’un des futurs époux est français, demandez aussi le CCAM au consulat de France.",
+            "en": "Ask the local authority for its identity, birth and marriage capacity requirements. If either partner is French, also ask the French consulate for a CCAM.",
+            "ar": "اسأل السلطة المحلية عن وثائق الهوية والولادة والأهلية المطلوبة. إذا كان أحد الطرفين فرنسياً فاطلب أيضاً شهادة الأهلية من القنصلية الفرنسية.",
+            "uk": "Уточніть у місцевого органу вимоги до документів про особу, народження й шлюбну правоздатність. Якщо один із партнерів є громадянином Франції, попросіть також CCAM у консульстві Франції.",
+            "fa": "مدارک هویت، تولد و صلاحیت لازم را از مقام محل ازدواج بپرسید. اگر یکی از زوجین فرانسوی است، CCAM را نیز از کنسولگری فرانسه بخواهید."
+          },
+          {
+            "fr": "Vérifiez si l’acte de mariage doit être apostillé, légalisé ou s’il est dispensé, selon le pays qui l’a émis. Préparez une traduction française par un traducteur habilité si elle est exigée.",
+            "en": "Check whether the marriage record needs an apostille, legalisation or neither, depending on the issuing country. Arrange a French translation by an authorised translator if required.",
+            "ar": "تحقق مما إذا كانت وثيقة الزواج تحتاج إلى أبوستيل أو تصديق أو معفاة، حسب بلد إصدارها. حضّر ترجمة فرنسية لدى مترجم معتمد إذا طُلبت.",
+            "uk": "Уточніть за країною видачі, чи потрібен апостиль, легалізація або діє звільнення. За вимогою підготуйте переклад французькою в уповноваженого перекладача.",
+            "fa": "بر اساس کشور صادرکننده بررسی کنید سند ازدواج نیاز به آپوستیل، تصدیق یا معافیت دارد. در صورت لزوم ترجمهٔ فرانسوی را از مترجم مجاز بگیرید."
+          },
+          {
+            "fr": "Si l’un des époux est français, demandez la transcription auprès du service français compétent pour le lieu du mariage. Sinon, présentez l’acte étranger et les pièces requises au service français qui en a besoin.",
+            "en": "If either spouse is French, request transcription from the French office responsible for the wedding location. Otherwise, present the foreign record and required documents to the French office that needs them.",
+            "ar": "إذا كان أحد الزوجين فرنسياً، اطلب تسجيل العقد لدى الجهة الفرنسية المختصة بمكان الزواج. وإلا فقدم العقد الأجنبي والوثائق اللازمة للجهة الفرنسية التي تحتاجها.",
+            "uk": "Якщо один із подружжя є громадянином Франції, подайте заяву на внесення акта до французького реєстру до компетентної служби. В інших випадках подайте іноземний акт і потрібні документи установі, яка їх потребує.",
+            "fa": "اگر یکی از زوجین فرانسوی است، ثبت سند را از ادارهٔ فرانسوی مسئول محل ازدواج درخواست کنید. در غیر این صورت سند خارجی و مدارک لازم را به ادارهٔ متقاضی فرانسوی بدهید."
+          },
+          {
+            "fr": "Présentez vos documents à la préfecture et demandez par écrit les conditions de retour. Vérifiez avec votre accompagnant les convocations et les conséquences du départ sur la procédure d’asile.",
+            "en": "Show your papers to the prefecture and request return conditions in writing. Check appointments and the effects of leaving on the asylum process with your adviser.",
+            "ar": "اعرض وثائقك على المحافظة واطلب شروط العودة كتابياً. راجع مع جهة المرافقة المواعيد وتبعات المغادرة على إجراءات اللجوء.",
+            "uk": "Пред’явіть документи префектурі й письмово запросіть умови повернення. Обговоріть із консультантом виклики та наслідки виїзду для процедури притулку.",
+            "fa": "مدارک را به پرفکتور نشان دهید و شرایط بازگشت را کتبی بپرسید. وقت‌های تعیین‌شده و پیامد خروج بر روند پناهندگی را با مشاور بررسی کنید."
+          }
+        ],
+        "counter": {
+          "title": "Mariage devant une autorité étrangère · Demande d’asile en cours",
+          "paragraphs": [
+            "L’autorité locale précise les conditions et le dossier de célébration. Si les deux futurs époux sont étrangers, le CCAM et la transcription des articles 171-2 et 171-5 ne découlent pas de ce seul mariage. L’acte étranger peut être présenté en France dans les conditions de l’article 47 du Code civil. Si l’un des époux est français, les formalités françaises des articles 171-2 et 171-5 sont à examiner.",
+            "L’authentification de l’acte étranger dépend du pays d’émission et des textes applicables : apostille délivrée par l’autorité désignée, légalisation suivant le circuit applicable, ou dispense. Une traduction par un traducteur habilité peut être exigée.",
+            "L’attestation de demande d’asile prévue à l’article L. 521-7 du CESEDA ne vaut pas décision de protection et n’ouvre pas, à elle seule, la reconstitution des actes par l’OFPRA.",
+            "Les conditions de sortie et de retour doivent être vérifiées séparément."
+          ]
+        },
+        "sources": [
+          "civil",
+          "ccam",
+          "transcript",
+          "abroad",
+          "foreignAuth",
+          "countryAuth",
+          "reentry",
+          "asylumCert",
+          "asylum"
+        ]
+      },
+      "demande_consulat_origine": {
+        "authority": {
+          "fr": "Service qui demande la pièce. En cas de risque, association spécialisée ou avocat avant tout contact.",
+          "en": "The office requesting the document. If there is a risk, speak to a specialist organisation or lawyer before making contact.",
+          "ar": "الجهة التي تطلب الوثيقة. عند وجود خطر استشر جمعية مختصة أو محامياً قبل أي اتصال.",
+          "uk": "Установа, що просить документ. Якщо є ризик, зверніться до профільної організації чи адвоката перед контактом.",
+          "fa": "ادارهٔ درخواست‌کننده. در صورت خطر، پیش از تماس با نهاد تخصصی یا وکیل مشورت کنید."
+        },
+        "alert": {
+          "fr": "Avant de contacter les autorités que vous dites craindre, demandez conseil. L’instruction de votre demande d’asile se fait de manière confidentielle.",
+          "en": "Get advice before contacting the authorities you say you fear. Your asylum application is examined confidentially.",
+          "ar": "استشر مختصاً قبل الاتصال بالسلطات التي تقول إنك تخشاها. يُدرس طلب لجوئك بسرية.",
+          "uk": "Порадьтеся з фахівцем перед зверненням до органів, яких ви побоюєтесь. Вашу заяву про притулок розглядають конфіденційно.",
+          "fa": "پیش از تماس با مقام‌هایی که از آن‌ها بیم دارید، مشورت کنید. درخواست پناهندگی محرمانه بررسی می‌شود."
+        },
+        "steps": [
+          {
+            "fr": "Présentez l’attestation de demande d’asile et les justificatifs disponibles, selon la démarche. Demandez à votre structure d’accompagnement d’évaluer le risque et les solutions de remplacement.",
+            "en": "Show the asylum application certificate and documents you have, as appropriate. Ask your support organisation to assess the risk and available alternatives.",
+            "ar": "قدّم شهادة طلب اللجوء والمستندات المتاحة بحسب المعاملة. اطلب من جهة المرافقة تقييم الخطر والبدائل.",
+            "uk": "Подайте довідку про притулок і наявні документи відповідно до процедури. Попросіть організацію супроводу оцінити ризик і можливі заміни.",
+            "fa": "گواهی درخواست پناهندگی و مدارک موجود را مطابق نوع کار ارائه دهید. از مرکز پشتیبانی بخواهید خطر و جایگزین‌ها را بررسی کند."
+          },
+          {
+            "fr": "Demandez le nom précis de la pièce, le fondement de la demande et les pièces de remplacement recevables pour cette démarche. Demandez une réponse écrite si le blocage persiste.",
+            "en": "Ask for the exact document, the basis for the request, and acceptable alternatives for this procedure. Ask for a written response if the issue persists.",
+            "ar": "اطلب اسم الوثيقة على وجه الدقة وأساس الطلب والبدائل المقبولة لهذه المعاملة. اطلب رداً مكتوباً إذا استمر التعطيل.",
+            "uk": "Уточніть точну назву документа, підставу вимоги й прийнятні заміни для цієї процедури. Якщо проблема лишається, попросіть письмову відповідь.",
+            "fa": "نام دقیق مدرک، مبنای درخواست و جایگزین‌های پذیرفتنی برای همان کار را بپرسید. اگر مشکل باقی ماند، پاسخ کتبی بگیرید."
+          }
+        ],
+        "counter": {
+          "title": "Justificatif demandé par un service · Demande d’asile en cours",
+          "paragraphs": [
+            "Merci de préciser par écrit la pièce demandée, le fondement de l’exigence et les autres justificatifs recevables au regard de la démarche.",
+            "L’attestation de demande d’asile prévue à l’article L. 521-7 du CESEDA ne vaut pas décision de protection et n’ouvre pas, à elle seule, la reconstitution des actes par l’OFPRA.",
+            "L’article L. 121-9 du CESEDA ne confère pas à l’OFPRA une compétence générale pour reconstituer l’état civil de toute personne étrangère.",
+            "Lorsqu’un contact avec les autorités étrangères présente un risque, il convient de rechercher d’abord les pièces de remplacement recevables pour cette démarche."
+          ]
+        },
+        "sources": [
+          "civilOfpra",
+          "asylumCert",
+          "asylum"
+        ]
+      },
+      "titre_voyage": {
+        "authority": {
+          "fr": "Préfecture et structure d’accompagnement ou avocat, avant toute sortie.",
+          "en": "Prefecture and your support organisation or lawyer, before leaving.",
+          "ar": "المحافظة وجهة المرافقة أو المحامي قبل أي مغادرة.",
+          "uk": "Префектура та організація супроводу чи адвокат до виїзду.",
+          "fa": "پرفکتور و مرکز پشتیبانی یا وکیل، پیش از هر خروج."
+        },
+        "alert": {
+          "fr": "L’attestation de demande d’asile ne garantit pas votre retour en France. Reportez votre départ tant que le droit au retour n’a pas été vérifié.",
+          "en": "An asylum application certificate does not guarantee re-entry to France. Postpone departure until your right to return is confirmed.",
+          "ar": "شهادة طلب اللجوء لا تضمن العودة إلى فرنسا. أجّل المغادرة حتى يتم التحقق من حق العودة.",
+          "uk": "Довідка про подання заяви про притулок не гарантує повернення до Франції. Відкладіть поїздку, доки не перевірите право на повернення.",
+          "fa": "گواهی درخواست پناهندگی بازگشت به فرانسه را تضمین نمی‌کند. سفر را تا بررسی حق بازگشت به تعویق بیندازید."
+        },
+        "steps": [
+          {
+            "fr": "Présentez vos documents à la préfecture et demandez par écrit les conditions de retour. Vérifiez avec votre accompagnant les convocations et les conséquences du départ sur la procédure d’asile.",
+            "en": "Show your papers to the prefecture and request return conditions in writing. Check appointments and the effects of leaving on the asylum process with your adviser.",
+            "ar": "اعرض وثائقك على المحافظة واطلب شروط العودة كتابياً. راجع مع جهة المرافقة المواعيد وتبعات المغادرة على إجراءات اللجوء.",
+            "uk": "Пред’явіть документи префектурі й письмово запросіть умови повернення. Обговоріть із консультантом виклики та наслідки виїзду для процедури притулку.",
+            "fa": "مدارک را به پرفکتور نشان دهید و شرایط بازگشت را کتبی بپرسید. وقت‌های تعیین‌شده و پیامد خروج بر روند پناهندگی را با مشاور بررسی کنید."
+          }
+        ],
+        "counter": {
+          "title": "Document de voyage et retour en France · Demande d’asile en cours",
+          "paragraphs": [
+            "L’attestation prévue à l’article L. 521-7 du CESEDA permet le maintien en France dans les conditions de la procédure d’asile. Elle ne constitue pas un titre de voyage et ne garantit pas la réadmission.",
+            "Avant le départ, merci de vérifier le document de voyage, les conditions d’entrée et de transit ainsi que celles du retour en France au regard de la situation individuelle."
+          ]
+        },
+        "sources": [
+          "asylumCert",
+          "asylum",
+          "travelCode",
+          "reentry"
+        ]
+      }
+    },
+    "naturalise_ex_refugie": {
+      "mariage_france": {
+        "authority": {
+          "fr": "Mairie du mariage. Pour un acte français, service dépositaire, généralement le SCEC si vous êtes né à l’étranger.",
+          "en": "Wedding town hall. For a French record, the office holding it, usually the SCEC if you were born abroad.",
+          "ar": "بلدية الزواج. للوثيقة الفرنسية، الجهة التي تحفظها، وغالباً مصلحة الحالة المدنية المركزية (SCEC) عند الولادة في الخارج.",
+          "uk": "Мерія за місцем шлюбу. Для французького акта — служба, яка його зберігає, зазвичай SCEC для народжених за кордоном.",
+          "fa": "شهرداری محل ازدواج. برای سند فرانسوی، ادارهٔ نگهدارنده؛ برای متولدان خارج معمولاً SCEC."
+        },
+        "alert": {
+          "fr": "Un acte ancien et un acte impossible à obtenir relèvent de règles différentes. Une déclaration sur l’honneur ne remplace pas à elle seule l’acte de naissance.",
+          "en": "An old record and a record that cannot be obtained are treated differently. A sworn personal statement alone cannot replace a birth record.",
+          "ar": "تختلف القواعد بين الوثيقة القديمة والوثيقة المتعذر الحصول عليها. التصريح بالشرف وحده لا يحل محل وثيقة الولادة.",
+          "uk": "На давній акт і на акт, який неможливо отримати, поширюються різні правила. Власної заяви під присягою недостатньо для заміни акта про народження.",
+          "fa": "سند قدیمی و سندی که دریافتش ناممکن است قواعد متفاوت دارند. اقرارنامهٔ شخصی به‌تنهایی جای سند تولد را نمی‌گیرد."
+        },
+        "steps": [
+          {
+            "fr": "Si vous êtes né à l’étranger, demandez votre acte français au Service central d’état civil (SCEC) à Nantes. Pour un extrait français, prévoyez un acte de trois mois maximum au dépôt, si la mairie en a besoin.",
+            "en": "If born abroad, request your French record from the Central Civil Registry (SCEC) in Nantes. If the town hall needs a French extract, use one no more than three months old at filing.",
+            "ar": "إذا ولدت في الخارج، اطلب وثيقتك الفرنسية من المصلحة المركزية للحالة المدنية (SCEC) في نانت. إذا احتاجت البلدية مستخرجاً فرنسياً، فليكن صادراً منذ ثلاثة أشهر كحد أقصى وقت إيداع الملف.",
+            "uk": "Якщо ви народилися за кордоном, замовте французький акт у Центральній службі цивільного стану (SCEC) у Нанті. Якщо мерії потрібен французький витяг, він має бути не старшим за три місяці на дату подання.",
+            "fa": "اگر خارج از فرانسه متولد شده‌اید، سند فرانسوی را از ادارهٔ مرکزی ثبت احوال (SCEC) در نانت بگیرید. اگر شهرداری رونوشت می‌خواهد، زمان ثبت پرونده بیش از سه ماه از صدورش نگذشته باشد."
+          },
+          {
+            "fr": "Si l’acte de naissance est impossible à obtenir, consultez un notaire pour l’acte de notoriété de l’article 71, avec au moins trois témoins et les justificatifs disponibles.",
+            "en": "If it is impossible to obtain the birth record, ask a notary about an Article 71 attestation based on at least three witnesses and any available evidence.",
+            "ar": "إذا استحال الحصول على وثيقة الولادة، راجع كاتب عدل بشأن وثيقة إثبات الشهرة وفق المادة 71، مع ثلاثة شهود على الأقل والوثائق المتاحة.",
+            "uk": "Якщо акт про народження неможливо отримати, зверніться до нотаріуса щодо акта за статтею 71 із щонайменше трьома свідками та наявними доказами.",
+            "fa": "اگر گرفتن سند تولد ناممکن است، دربارهٔ گواهی موضوع مادهٔ ۷۱ با دفتر اسناد رسمی مشورت کنید و دست‌کم سه گواه و مدارک موجود را همراه ببرید."
+          },
+          {
+            "fr": "Si le dossier est bloqué, demandez un écrit de la mairie. Vous pouvez demander au procureur de la République du tribunal judiciaire compétent d’examiner la difficulté d’état civil.",
+            "en": "If blocked, ask the town hall for a written response. You can ask the public prosecutor at the competent court to examine the civil registry issue.",
+            "ar": "إذا تعطل الملف فاطلب رداً مكتوباً من البلدية. يمكنك طلب دراسة إشكال الحالة المدنية من وكيل الجمهورية لدى المحكمة المختصة.",
+            "uk": "Якщо справа зупинилась, попросіть письмову відповідь мерії. Можна звернутися до прокурора при компетентному суді щодо проблеми з реєстрацією.",
+            "fa": "اگر پرونده متوقف شد، پاسخ کتبی شهرداری را بخواهید. می‌توانید بررسی مشکل ثبت احوال را از دادستان دادگاه صالح درخواست کنید."
+          }
+        ],
+        "counter": {
+          "title": "Acte de naissance français et mariage · Français naturalisé",
+          "paragraphs": [
+            "Après acquisition de la nationalité française, les copies de l’acte français sont demandées au service qui le détient, notamment au Service central d’état civil (Nantes) si l’acte y est établi. Une pièce étrangère peut être pertinente pour un fait distinct qui n’apparaît pas dans les actes français.",
+            "L’article 70 du Code civil prévoit que l’extrait avec filiation délivré par un officier français ne doit pas dater de plus de trois mois.",
+            "En cas d’impossibilité de se procurer l’acte de naissance, l’article 71 du Code civil permet de produire un acte de notoriété délivré par un notaire ou, à l’étranger, par les autorités diplomatiques ou consulaires françaises compétentes. Il repose sur les déclarations d’au moins trois témoins, ainsi que les autres pièces produites, et mentionne l’identité, la profession et le domicile du futur époux et de ses parents s’ils sont connus, le lieu et, autant que possible, l’époque de la naissance, ainsi que l’empêchement. Les témoins et l’autorité qui le délivre le signent.",
+            "Les articles 63, 70 et 71 du Code civil régissent les pièces du dossier de mariage en France. Si une pièce ou une condition fait difficulté, merci de préciser par écrit les justificatifs recevables. L’officier de l’état civil exerce ses fonctions sous le contrôle du procureur de la République (art. 34-1)."
+          ]
+        },
+        "sources": [
+          "civil",
+          "art71",
+          "wedding",
+          "scec",
+          "naturalisation"
+        ]
+      },
+      "mariage_etranger": {
+        "authority": {
+          "fr": "Consulat de France compétent pour le lieu du mariage et autorité locale chargée de la célébration.",
+          "en": "French consulate responsible for the wedding location and the local authority conducting the ceremony.",
+          "ar": "القنصلية الفرنسية المختصة بمكان الزواج والسلطة المحلية التي تعقده.",
+          "uk": "Французьке консульство, відповідальне за місце шлюбу, та місцевий орган, який проводить церемонію.",
+          "fa": "کنسولگری فرانسهٔ مسئول محل ازدواج و مقام محلی برگزارکننده."
+        },
+        "alert": {
+          "fr": "Pour un mariage célébré par l’autorité locale, demandez le CCAM français avant la cérémonie. Prévoyez la transcription ensuite.",
+          "en": "For a wedding before a local authority, request a French certificate of capacity to marry before the ceremony. Arrange transcription afterwards.",
+          "ar": "للزواج أمام سلطة محلية، اطلب شهادة الأهلية الفرنسية قبل المراسم واعمل على تسجيل العقد بعدها.",
+          "uk": "Для шлюбу перед місцевим органом отримайте французьке свідоцтво про шлюбну правоздатність до церемонії. Після цього подайте заяву на внесення акта до французького реєстру.",
+          "fa": "برای ازدواج نزد مقام محلی، گواهی صلاحیت ازدواج فرانسه را پیش از مراسم بگیرید. سپس برای ثبت سند اقدام کنید."
+        },
+        "steps": [
+          {
+            "fr": "Avant la célébration, demandez au consulat de France compétent les pièces et la procédure pour obtenir le certificat de capacité à mariage (CCAM). Vérifiez aussi les conditions auprès de l’autorité locale.",
+            "en": "Before the ceremony, ask the competent French consulate what documents and steps are needed for the certificate of capacity to marry (CCAM). Check local requirements as well.",
+            "ar": "قبل الزواج اسأل القنصلية الفرنسية المختصة عن الوثائق والإجراءات للحصول على شهادة الأهلية للزواج (CCAM)، وتحقق من متطلبات السلطة المحلية.",
+            "uk": "До церемонії запитайте в компетентному консульстві Франції про документи та порядок отримання CCAM. Уточніть також місцеві вимоги.",
+            "fa": "پیش از مراسم، مدارک و روند دریافت گواهی صلاحیت ازدواج (CCAM) را از کنسولگری مسئول فرانسه بپرسید. شرایط محل ازدواج را نیز بررسی کنید."
+          },
+          {
+            "fr": "Vérifiez si l’acte de mariage doit être apostillé, légalisé ou s’il est dispensé, selon le pays qui l’a émis. Préparez une traduction française par un traducteur habilité si elle est exigée.",
+            "en": "Check whether the marriage record needs an apostille, legalisation or neither, depending on the issuing country. Arrange a French translation by an authorised translator if required.",
+            "ar": "تحقق مما إذا كانت وثيقة الزواج تحتاج إلى أبوستيل أو تصديق أو معفاة، حسب بلد إصدارها. حضّر ترجمة فرنسية لدى مترجم معتمد إذا طُلبت.",
+            "uk": "Уточніть за країною видачі, чи потрібен апостиль, легалізація або діє звільнення. За вимогою підготуйте переклад французькою в уповноваженого перекладача.",
+            "fa": "بر اساس کشور صادرکننده بررسی کنید سند ازدواج نیاز به آپوستیل، تصدیق یا معافیت دارد. در صورت لزوم ترجمهٔ فرانسوی را از مترجم مجاز بگیرید."
+          },
+          {
+            "fr": "Si l’un des époux est français, demandez la transcription auprès du service français compétent pour le lieu du mariage. Sinon, présentez l’acte étranger et les pièces requises au service français qui en a besoin.",
+            "en": "If either spouse is French, request transcription from the French office responsible for the wedding location. Otherwise, present the foreign record and required documents to the French office that needs them.",
+            "ar": "إذا كان أحد الزوجين فرنسياً، اطلب تسجيل العقد لدى الجهة الفرنسية المختصة بمكان الزواج. وإلا فقدم العقد الأجنبي والوثائق اللازمة للجهة الفرنسية التي تحتاجها.",
+            "uk": "Якщо один із подружжя є громадянином Франції, подайте заяву на внесення акта до французького реєстру до компетентної служби. В інших випадках подайте іноземний акт і потрібні документи установі, яка їх потребує.",
+            "fa": "اگر یکی از زوجین فرانسوی است، ثبت سند را از ادارهٔ فرانسوی مسئول محل ازدواج درخواست کنید. در غیر این صورت سند خارجی و مدارک لازم را به ادارهٔ متقاضی فرانسوی بدهید."
+          }
+        ],
+        "counter": {
+          "title": "CCAM et transcription · Français naturalisé",
+          "paragraphs": [
+            "Pour un mariage devant une autorité étrangère avec au moins un futur époux français, l’article 171-2 du Code civil prévoit la délivrance préalable du CCAM par l’autorité diplomatique ou consulaire compétente. L’article 171-5 prévoit la transcription de l’acte pour son opposabilité aux tiers en France. La demande se fait auprès du service français compétent pour le lieu du mariage.",
+            "L’authentification de l’acte étranger dépend du pays d’émission et des textes applicables : apostille délivrée par l’autorité désignée, légalisation suivant le circuit applicable, ou dispense. Une traduction par un traducteur habilité peut être exigée."
+          ]
+        },
+        "sources": [
+          "ccam",
+          "transcript",
+          "abroad",
+          "foreignAuth",
+          "countryAuth",
+          "frenchAuth"
+        ]
+      },
+      "demande_consulat_origine": {
+        "authority": {
+          "fr": "Service qui demande la pièce. En cas de risque, association spécialisée ou avocat avant tout contact.",
+          "en": "The office requesting the document. If there is a risk, speak to a specialist organisation or lawyer before making contact.",
+          "ar": "الجهة التي تطلب الوثيقة. عند وجود خطر استشر جمعية مختصة أو محامياً قبل أي اتصال.",
+          "uk": "Установа, що просить документ. Якщо є ризик, зверніться до профільної організації чи адвоката перед контактом.",
+          "fa": "ادارهٔ درخواست‌کننده. در صورت خطر، پیش از تماس با نهاد تخصصی یا وکیل مشورت کنید."
+        },
+        "alert": {
+          "fr": "Pour prouver votre état civil français, commencez par demander l’acte français au service qui le détient.",
+          "en": "To prove your French civil status, start by requesting the French record from the office that holds it.",
+          "ar": "لإثبات حالتك المدنية الفرنسية، اطلب أولاً الوثيقة الفرنسية من الجهة التي تحفظها.",
+          "uk": "Для підтвердження французького цивільного стану спочатку отримайте акт у службі, яка його зберігає.",
+          "fa": "برای اثبات ثبت احوال فرانسوی، اول سند فرانسوی را از ادارهٔ نگهدارنده بخواهید."
+        },
+        "steps": [
+          {
+            "fr": "Pour établir votre identité ou votre état civil français, présentez la pièce française pertinente : carte d’identité, passeport ou acte d’état civil selon la démarche.",
+            "en": "To establish your French identity or civil status, show the relevant French identity card, passport or civil record, depending on the procedure.",
+            "ar": "لإثبات الهوية أو الحالة المدنية الفرنسية، قدّم بطاقة الهوية الفرنسية أو الجواز أو وثيقة الحالة المدنية بحسب المعاملة.",
+            "uk": "Для підтвердження французької особи чи цивільного стану подайте доречний французький документ: посвідчення, паспорт або акт, залежно від процедури.",
+            "fa": "برای اثبات هویت یا ثبت احوال فرانسوی، بسته به نوع کار کارت هویت، گذرنامه یا سند ثبت احوال فرانسوی را ارائه کنید."
+          },
+          {
+            "fr": "Demandez le nom précis de la pièce, le fondement de la demande et les pièces de remplacement recevables pour cette démarche. Demandez une réponse écrite si le blocage persiste.",
+            "en": "Ask for the exact document, the basis for the request, and acceptable alternatives for this procedure. Ask for a written response if the issue persists.",
+            "ar": "اطلب اسم الوثيقة على وجه الدقة وأساس الطلب والبدائل المقبولة لهذه المعاملة. اطلب رداً مكتوباً إذا استمر التعطيل.",
+            "uk": "Уточніть точну назву документа, підставу вимоги й прийнятні заміни для цієї процедури. Якщо проблема лишається, попросіть письмову відповідь.",
+            "fa": "نام دقیق مدرک، مبنای درخواست و جایگزین‌های پذیرفتنی برای همان کار را بپرسید. اگر مشکل باقی ماند، پاسخ کتبی بگیرید."
+          }
+        ],
+        "counter": {
+          "title": "Pièce d’identité ou d’état civil · Français naturalisé",
+          "paragraphs": [
+            "Après acquisition de la nationalité française, les copies de l’acte français sont demandées au service qui le détient, notamment au Service central d’état civil (Nantes) si l’acte y est établi. Une pièce étrangère peut être pertinente pour un fait distinct qui n’apparaît pas dans les actes français.",
+            "Pour une démarche d’identification, l’intéressé peut produire le justificatif français prévu pour cette procédure. Si une pièce du pays d’origine est demandée pour un autre objet, merci de préciser quel fait reste à établir et quelles pièces sont recevables."
+          ]
+        },
+        "sources": [
+          "scec",
+          "naturalisation",
+          "passport"
+        ]
+      },
+      "titre_voyage": {
+        "authority": {
+          "fr": "Mairie équipée d’une station de recueil en France ou consulat de France à l’étranger.",
+          "en": "French town hall with a passport enrolment station, or a French consulate abroad.",
+          "ar": "بلدية مجهزة لاستقبال طلبات الجواز في فرنسا أو قنصلية فرنسا في الخارج.",
+          "uk": "Мерія з обладнанням для прийому заяв у Франції або консульство Франції за кордоном.",
+          "fa": "شهرداری مجهز به دستگاه ثبت درخواست در فرانسه یا کنسولگری فرانسه در خارج."
+        },
+        "alert": {
+          "fr": "Vérifiez les délais et les conditions d’entrée du pays de destination avant d’acheter un billet.",
+          "en": "Check processing times and the destination country’s entry conditions before buying a ticket.",
+          "ar": "تحقق من المهل وشروط دخول بلد المقصد قبل شراء التذكرة.",
+          "uk": "Перевірте строки оформлення та умови в’їзду до країни призначення до купівлі квитка.",
+          "fa": "پیش از خرید بلیت، زمان صدور و شرایط ورود کشور مقصد را بررسی کنید."
+        },
+        "steps": [
+          {
+            "fr": "Prenez rendez-vous et préparez photo, justificatif de domicile, timbre fiscal et pièce d’identité ou justificatifs d’état civil et de nationalité si demandés. Une pré-demande France Titres peut faciliter le dépôt en mairie.",
+            "en": "Book an appointment and prepare a photo, proof of address, tax stamp and ID or civil status and nationality evidence if requested. A France Titres pre-application can make filing at the town hall easier.",
+            "ar": "احجز موعداً وجهز صورة وإثبات السكن والطابع الضريبي ووثيقة الهوية أو مستندات الحالة المدنية والجنسية إذا طُلبت. يسهل الطلب الأولي عبر France Titres الإيداع في البلدية.",
+            "uk": "Запишіться на прийом і підготуйте фото, підтвердження адреси, фіскальну марку та посвідчення або докази цивільного стану й громадянства, якщо їх вимагають. Попередня заявка через France Titres може спростити подання в мерії.",
+            "fa": "وقت بگیرید و عکس، مدرک نشانی، تمبر مالیاتی و مدرک هویت یا در صورت درخواست مدرک ثبت احوال و تابعیت را آماده کنید. پیش‌درخواست France Titres ثبت نزد شهرداری را آسان‌تر می‌کند."
+          }
+        ],
+        "counter": {
+          "title": "Passeport français · Français naturalisé",
+          "paragraphs": [
+            "Le passeport français relève de la procédure de droit commun. En France, la demande est déposée en personne dans une mairie équipée ; à l’étranger, auprès du poste consulaire français compétent. Pour une première demande, les pièces d’identité, d’état civil et de nationalité dépendent du dossier. Merci d’indiquer le justificatif manquant."
+          ]
+        },
+        "sources": [
+          "passport",
+          "scec",
+          "naturalisation"
+        ]
+      }
+    }
+  }
+}
